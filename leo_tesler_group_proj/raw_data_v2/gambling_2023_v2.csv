@@ -1,0 +1,1405 @@
+Sport Level,Location Type,Licensee,Tier 1 Wagers,Tier 1 Handle,Tier 2 Wagers,Tier 2 Handle,Month,Numerical Month,Year
+Professional,In-Person Wagering,"Alton Casino, LLC",21145,2966174.54,24003,1015770.91,January,1,2023
+Professional,In-Person Wagering,"Casino Queen, Inc.",78301,3362030.71,44184,1507277.11,January,1,2023
+Professional,In-Person Wagering,Elgin Riverboat Resort,3947,771813.95,11607,491303.18,January,1,2023
+Professional,In-Person Wagering,"Fairmount Park, Inc.",17011,1355981,3056,331466,January,1,2023
+Professional,In-Person Wagering,"Hawthorne Race Course, Inc.",28195,2990368.4,107,11940.2,January,1,2023
+Professional,In-Person Wagering,"HC Aurora, LLC",8977,823719.11,9230,886410.77,January,1,2023
+Professional,In-Person Wagering,"HC Joliet, LLC",8549,842181.91,7383,393753.96,January,1,2023
+Professional,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",40845,7559629.14,34657,3872314.96,January,1,2023
+Professional,In-Person Wagering,Par-A-Dice Gaming Corporation,7423,570834.22,1086,64875.78,January,1,2023
+Professional,Online Wagering,"Alton Casino, LLC",0,0,0,0,January,1,2023
+Professional,Online Wagering,"Casino Queen, Inc.",3741670,139747727.2,4809328,139509165.4,January,1,2023
+Professional,Online Wagering,Elgin Riverboat Resort,126451,20939487.02,254823,21456629.02,January,1,2023
+Professional,Online Wagering,"Fairmount Park, Inc.",11106024,182119733,5603119,145356599,January,1,2023
+Professional,Online Wagering,"Hawthorne Race Course, Inc.",478109,23041137.8,333107,36160171.85,January,1,2023
+Professional,Online Wagering,"HC Aurora, LLC",92768,7706227,504208,29330560,January,1,2023
+Professional,Online Wagering,"HC Joliet, LLC",0,0,0,0,January,1,2023
+Professional,Online Wagering,"Midwest Gaming & Entertainment, LLC",479715,28618251.74,869075,51588375.1,January,1,2023
+Professional,Online Wagering,Par-A-Dice Gaming Corporation,485404,25627933.1,481947,22865045.65,January,1,2023
+Professional,Total,"Alton Casino, LLC",21145,2966174.54,24003,1015770.91,January,1,2023
+Professional,Total,"Casino Queen, Inc.",3819971,143109757.9,4853512,141016442.5,January,1,2023
+Professional,Total,Elgin Riverboat Resort,130398,21711300.97,266430,21947932.2,January,1,2023
+Professional,Total,"Fairmount Park, Inc.",11123035,183475714,5606175,145688065,January,1,2023
+Professional,Total,"Hawthorne Race Course, Inc.",506304,26031506.2,333214,36172112.05,January,1,2023
+Professional,Total,"HC Aurora, LLC",101745,8529946.11,513438,30216970.77,January,1,2023
+Professional,Total,"HC Joliet, LLC",8549,842181.91,7383,393753.96,January,1,2023
+Professional,Total,"Midwest Gaming & Entertainment, LLC",520560,36177880.88,903732,55460690.06,January,1,2023
+Professional,Total,Par-A-Dice Gaming Corporation,492827,26198767.32,483033,22929921.43,January,1,2023
+College,In-Person Wagering,"Alton Casino, LLC",5447,1159041.47,1743,171056.54,January,1,2023
+College,In-Person Wagering,"Casino Queen, Inc.",2689,435077.73,1963,241111.14,January,1,2023
+College,In-Person Wagering,Elgin Riverboat Resort,1075,124006.75,2497,68955.8,January,1,2023
+College,In-Person Wagering,"Fairmount Park, Inc.",1296,159937,451,121962,January,1,2023
+College,In-Person Wagering,"Hawthorne Race Course, Inc.",5882,755132.8,0,0,January,1,2023
+College,In-Person Wagering,"HC Aurora, LLC",1814,169439.04,1099,315467.66,January,1,2023
+College,In-Person Wagering,"HC Joliet, LLC",1935,185130.91,597,70653.46,January,1,2023
+College,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",7603,1710227.45,2683,645647.51,January,1,2023
+College,In-Person Wagering,Par-A-Dice Gaming Corporation,1263,479617.75,201,36267.75,January,1,2023
+College,Online Wagering,"Alton Casino, LLC",0,0,0,0,January,1,2023
+College,Online Wagering,"Casino Queen, Inc.",979353,43602399.35,161222,8522023.33,January,1,2023
+College,Online Wagering,Elgin Riverboat Resort,63214,11626323.68,39161,3555440.59,January,1,2023
+College,Online Wagering,"Fairmount Park, Inc.",282123,18020376,220761,26062253,January,1,2023
+College,Online Wagering,"Hawthorne Race Course, Inc.",82114,5623027.76,61403,7831803.03,January,1,2023
+College,Online Wagering,"HC Aurora, LLC",46040,4146987,35859,5509984,January,1,2023
+College,Online Wagering,"HC Joliet, LLC",0,0,0,0,January,1,2023
+College,Online Wagering,"Midwest Gaming & Entertainment, LLC",159419,7700599.03,80676,8679141.88,January,1,2023
+College,Online Wagering,Par-A-Dice Gaming Corporation,68865,6863058.2,14539,1537610.33,January,1,2023
+College,Total,"Alton Casino, LLC",5447,1159041.47,1743,171056.54,January,1,2023
+College,Total,"Casino Queen, Inc.",982042,44037477.08,163185,8763134.47,January,1,2023
+College,Total,Elgin Riverboat Resort,64289,11750330.43,41658,3624396.39,January,1,2023
+College,Total,"Fairmount Park, Inc.",283419,18180313,221212,26184215,January,1,2023
+College,Total,"Hawthorne Race Course, Inc.",87996,6378160.56,61403,7831803.03,January,1,2023
+College,Total,"HC Aurora, LLC",47854,4316426.04,36958,5825451.66,January,1,2023
+College,Total,"HC Joliet, LLC",1935,185130.91,597,70653.46,January,1,2023
+College,Total,"Midwest Gaming & Entertainment, LLC",167022,9410826.48,83359,9324789.39,January,1,2023
+College,Total,Par-A-Dice Gaming Corporation,70128,7342675.95,14740,1573878.08,January,1,2023
+Motor Race,In-Person Wagering,"Alton Casino, LLC",49,590,1,670,January,1,2023
+Motor Race,In-Person Wagering,"Casino Queen, Inc.",0,0,0,0,January,1,2023
+Motor Race,In-Person Wagering,Elgin Riverboat Resort,3,40,1,10,January,1,2023
+Motor Race,In-Person Wagering,"Fairmount Park, Inc.",7,120,0,0,January,1,2023
+Motor Race,In-Person Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,January,1,2023
+Motor Race,In-Person Wagering,"HC Aurora, LLC",0,0,0,0,January,1,2023
+Motor Race,In-Person Wagering,"HC Joliet, LLC",3,20,2,30,January,1,2023
+Motor Race,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",3,735,0,0,January,1,2023
+Motor Race,In-Person Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,January,1,2023
+Motor Race,Online Wagering,"Alton Casino, LLC",0,0,0,0,January,1,2023
+Motor Race,Online Wagering,"Casino Queen, Inc.",8,155,655,6875.92,January,1,2023
+Motor Race,Online Wagering,Elgin Riverboat Resort,70,1286,27,2325.87,January,1,2023
+Motor Race,Online Wagering,"Fairmount Park, Inc.",328,3097,0,0,January,1,2023
+Motor Race,Online Wagering,"Hawthorne Race Course, Inc.",39,736.42,0,0,January,1,2023
+Motor Race,Online Wagering,"HC Aurora, LLC",5,68,0,0,January,1,2023
+Motor Race,Online Wagering,"HC Joliet, LLC",0,0,0,0,January,1,2023
+Motor Race,Online Wagering,"Midwest Gaming & Entertainment, LLC",65,1332.77,0,0,January,1,2023
+Motor Race,Online Wagering,Par-A-Dice Gaming Corporation,760,551.33,0,0,January,1,2023
+Motor Race,Total,"Alton Casino, LLC",49,590,1,670,January,1,2023
+Motor Race,Total,"Casino Queen, Inc.",8,155,655,6875.92,January,1,2023
+Motor Race,Total,Elgin Riverboat Resort,73,1326,28,2335.87,January,1,2023
+Motor Race,Total,"Fairmount Park, Inc.",335,3217,0,0,January,1,2023
+Motor Race,Total,"Hawthorne Race Course, Inc.",39,736.42,0,0,January,1,2023
+Motor Race,Total,"HC Aurora, LLC",5,68,0,0,January,1,2023
+Motor Race,Total,"HC Joliet, LLC",3,20,2,30,January,1,2023
+Motor Race,Total,"Midwest Gaming & Entertainment, LLC",68,2067.77,0,0,January,1,2023
+Motor Race,Total,Par-A-Dice Gaming Corporation,760,551.33,0,0,January,1,2023
+Other Event,In-Person Wagering,"Alton Casino, LLC",0,0,0,0,January,1,2023
+Other Event,In-Person Wagering,"Casino Queen, Inc.",0,0,0,0,January,1,2023
+Other Event,In-Person Wagering,Elgin Riverboat Resort,0,0,0,0,January,1,2023
+Other Event,In-Person Wagering,"Fairmount Park, Inc.",0,0,0,0,January,1,2023
+Other Event,In-Person Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,January,1,2023
+Other Event,In-Person Wagering,"HC Aurora, LLC",0,0,0,0,January,1,2023
+Other Event,In-Person Wagering,"HC Joliet, LLC",0,0,0,0,January,1,2023
+Other Event,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,January,1,2023
+Other Event,In-Person Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,January,1,2023
+Other Event,Online Wagering,"Alton Casino, LLC",0,0,0,0,January,1,2023
+Other Event,Online Wagering,"Casino Queen, Inc.",0,0,0,0,January,1,2023
+Other Event,Online Wagering,Elgin Riverboat Resort,0,0,0,0,January,1,2023
+Other Event,Online Wagering,"Fairmount Park, Inc.",0,0,0,0,January,1,2023
+Other Event,Online Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,January,1,2023
+Other Event,Online Wagering,"HC Aurora, LLC",0,0,0,0,January,1,2023
+Other Event,Online Wagering,"HC Joliet, LLC",0,0,0,0,January,1,2023
+Other Event,Online Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,January,1,2023
+Other Event,Online Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,January,1,2023
+Other Event,Total,"Alton Casino, LLC",0,0,0,0,January,1,2023
+Other Event,Total,"Casino Queen, Inc.",0,0,0,0,January,1,2023
+Other Event,Total,Elgin Riverboat Resort,0,0,0,0,January,1,2023
+Other Event,Total,"Fairmount Park, Inc.",0,0,0,0,January,1,2023
+Other Event,Total,"Hawthorne Race Course, Inc.",0,0,0,0,January,1,2023
+Other Event,Total,"HC Aurora, LLC",0,0,0,0,January,1,2023
+Other Event,Total,"HC Joliet, LLC",0,0,0,0,January,1,2023
+Other Event,Total,"Midwest Gaming & Entertainment, LLC",0,0,0,0,January,1,2023
+Other Event,Total,Par-A-Dice Gaming Corporation,0,0,0,0,January,1,2023
+Professional,In-Person Wagering,"Alton Casino, LLC",11443,1086639.91,15584,721716.13,February,2,2023
+Professional,In-Person Wagering,"Casino Queen, Inc.",54506,2240716.87,34501,1353067.67,February,2,2023
+Professional,In-Person Wagering,Elgin Riverboat Resort,2291,471405.3,7679,280143.76,February,2,2023
+Professional,In-Person Wagering,"Fairmount Park, Inc.",11512,1288992.27,1830,251762.98,February,2,2023
+Professional,In-Person Wagering,"Hawthorne Race Course, Inc.",18105,1743155.45,96,7594.95,February,2,2023
+Professional,In-Person Wagering,"HC Aurora, LLC",5351,461017.24,7362,719496.97,February,2,2023
+Professional,In-Person Wagering,"HC Joliet, LLC",5296,551964.02,4878,241556.2,February,2,2023
+Professional,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",24937,4461500.55,28443,3340655.67,February,2,2023
+Professional,In-Person Wagering,Par-A-Dice Gaming Corporation,4902,193214.88,1183,24936.13,February,2,2023
+Professional,Online Wagering,"Alton Casino, LLC",0,0,0,0,February,2,2023
+Professional,Online Wagering,"Casino Queen, Inc.",3147170,110478424,3343131,95229445.05,February,2,2023
+Professional,Online Wagering,Elgin Riverboat Resort,79610,12596324.61,189228,17389773.18,February,2,2023
+Professional,Online Wagering,"Fairmount Park, Inc.",8216195,128548516.8,4856855,117361861.3,February,2,2023
+Professional,Online Wagering,"Hawthorne Race Course, Inc.",322314,12971055.67,222816,21486565.24,February,2,2023
+Professional,Online Wagering,"HC Aurora, LLC",46268,4108868,348893,18111226,February,2,2023
+Professional,Online Wagering,"HC Joliet, LLC",0,0,0,0,February,2,2023
+Professional,Online Wagering,"Midwest Gaming & Entertainment, LLC",295993,15490888.01,650083,41034570.39,February,2,2023
+Professional,Online Wagering,Par-A-Dice Gaming Corporation,383472,18284436.22,380322,21494280.36,February,2,2023
+Professional,Total,"Alton Casino, LLC",11443,1086639.91,15584,721716.13,February,2,2023
+Professional,Total,"Casino Queen, Inc.",3201676,112719140.9,3377632,96582512.72,February,2,2023
+Professional,Total,Elgin Riverboat Resort,81901,13067729.91,196907,17669916.94,February,2,2023
+Professional,Total,"Fairmount Park, Inc.",8227707,129837509.1,4858685,117613624.2,February,2,2023
+Professional,Total,"Hawthorne Race Course, Inc.",340419,14714211.12,222912,21494160.19,February,2,2023
+Professional,Total,"HC Aurora, LLC",51619,4569885.24,356255,18830722.97,February,2,2023
+Professional,Total,"HC Joliet, LLC",5296,551964.02,4878,241556.2,February,2,2023
+Professional,Total,"Midwest Gaming & Entertainment, LLC",320930,19952388.56,678526,44375226.06,February,2,2023
+Professional,Total,Par-A-Dice Gaming Corporation,388374,18477651.1,381505,21519216.49,February,2,2023
+College,In-Person Wagering,"Alton Casino, LLC",6613,1076142.54,3028,348432.29,February,2,2023
+College,In-Person Wagering,"Casino Queen, Inc.",2899,510040.26,1951,310710.36,February,2,2023
+College,In-Person Wagering,Elgin Riverboat Resort,1599,103081.06,3630,88634.92,February,2,2023
+College,In-Person Wagering,"Fairmount Park, Inc.",1189,279674.75,405,119714.75,February,2,2023
+College,In-Person Wagering,"Hawthorne Race Course, Inc.",7395,799316.5,0,0,February,2,2023
+College,In-Person Wagering,"HC Aurora, LLC",2591,297236.95,1602,502694.41,February,2,2023
+College,In-Person Wagering,"HC Joliet, LLC",2874,294473.95,1006,96125.94,February,2,2023
+College,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",10165,2218536.09,4038,1122121.26,February,2,2023
+College,In-Person Wagering,Par-A-Dice Gaming Corporation,1503,326705.25,224,53767,February,2,2023
+College,Online Wagering,"Alton Casino, LLC",0,0,0,0,February,2,2023
+College,Online Wagering,"Casino Queen, Inc.",1313146,59316240.33,151639,8951151.79,February,2,2023
+College,Online Wagering,Elgin Riverboat Resort,76323,17276943.93,54991,6647733.28,February,2,2023
+College,Online Wagering,"Fairmount Park, Inc.",321754,21633099.47,307904,37376443.87,February,2,2023
+College,Online Wagering,"Hawthorne Race Course, Inc.",85477,8287890.75,72210,8123687.42,February,2,2023
+College,Online Wagering,"HC Aurora, LLC",49107,4831161,34118,5803702,February,2,2023
+College,Online Wagering,"HC Joliet, LLC",0,0,0,0,February,2,2023
+College,Online Wagering,"Midwest Gaming & Entertainment, LLC",189433,11472618.93,93818,12207821.22,February,2,2023
+College,Online Wagering,Par-A-Dice Gaming Corporation,84777,8038369.84,13077,1608971.45,February,2,2023
+College,Total,"Alton Casino, LLC",6613,1076142.54,3028,348432.29,February,2,2023
+College,Total,"Casino Queen, Inc.",1316045,59826280.59,153590,9261862.15,February,2,2023
+College,Total,Elgin Riverboat Resort,77922,17380024.99,58621,6736368.2,February,2,2023
+College,Total,"Fairmount Park, Inc.",322943,21912774.22,308309,37496158.62,February,2,2023
+College,Total,"Hawthorne Race Course, Inc.",92872,9087207.25,72210,8123687.42,February,2,2023
+College,Total,"HC Aurora, LLC",51698,5128397.95,35720,6306396.41,February,2,2023
+College,Total,"HC Joliet, LLC",2874,294473.95,1006,96125.94,February,2,2023
+College,Total,"Midwest Gaming & Entertainment, LLC",199598,13691155.02,97856,13329942.48,February,2,2023
+College,Total,Par-A-Dice Gaming Corporation,86280,8365075.09,13301,1662738.45,February,2,2023
+Motor Race,In-Person Wagering,"Alton Casino, LLC",296,5979.15,92,984.46,February,2,2023
+Motor Race,In-Person Wagering,"Casino Queen, Inc.",340,10921.15,44,1042,February,2,2023
+Motor Race,In-Person Wagering,Elgin Riverboat Resort,152,1395.5,8,280,February,2,2023
+Motor Race,In-Person Wagering,"Fairmount Park, Inc.",178,5590,0,0,February,2,2023
+Motor Race,In-Person Wagering,"Hawthorne Race Course, Inc.",33,2930,0,0,February,2,2023
+Motor Race,In-Person Wagering,"HC Aurora, LLC",77,919.7,18,250,February,2,2023
+Motor Race,In-Person Wagering,"HC Joliet, LLC",165,2161.3,76,931.03,February,2,2023
+Motor Race,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",147,7447.23,57,2325.37,February,2,2023
+Motor Race,In-Person Wagering,Par-A-Dice Gaming Corporation,44,591,0,0,February,2,2023
+Motor Race,Online Wagering,"Alton Casino, LLC",0,0,0,0,February,2,2023
+Motor Race,Online Wagering,"Casino Queen, Inc.",1899,29975.7,45168,434437.92,February,2,2023
+Motor Race,Online Wagering,Elgin Riverboat Resort,2345,45973.32,1249,33782.44,February,2,2023
+Motor Race,Online Wagering,"Fairmount Park, Inc.",32268,320095.63,3356,31501.12,February,2,2023
+Motor Race,Online Wagering,"Hawthorne Race Course, Inc.",1446,20379.98,361,4332.14,February,2,2023
+Motor Race,Online Wagering,"HC Aurora, LLC",4971,50816,2973,60065,February,2,2023
+Motor Race,Online Wagering,"HC Joliet, LLC",0,0,0,0,February,2,2023
+Motor Race,Online Wagering,"Midwest Gaming & Entertainment, LLC",5731,66450.68,2648,47373.53,February,2,2023
+Motor Race,Online Wagering,Par-A-Dice Gaming Corporation,3155,33492.82,1518,16349.44,February,2,2023
+Motor Race,Total,"Alton Casino, LLC",296,5979.15,92,984.46,February,2,2023
+Motor Race,Total,"Casino Queen, Inc.",2239,40896.85,45212,435479.92,February,2,2023
+Motor Race,Total,Elgin Riverboat Resort,2497,47368.82,1257,34062.44,February,2,2023
+Motor Race,Total,"Fairmount Park, Inc.",32446,325685.63,3356,31501.12,February,2,2023
+Motor Race,Total,"Hawthorne Race Course, Inc.",1479,23309.98,361,4332.14,February,2,2023
+Motor Race,Total,"HC Aurora, LLC",5048,51735.7,2991,60315,February,2,2023
+Motor Race,Total,"HC Joliet, LLC",165,2161.3,76,931.03,February,2,2023
+Motor Race,Total,"Midwest Gaming & Entertainment, LLC",5878,73897.91,2705,49698.9,February,2,2023
+Motor Race,Total,Par-A-Dice Gaming Corporation,3199,34083.82,1518,16349.44,February,2,2023
+Other Event,In-Person Wagering,"Alton Casino, LLC",0,0,0,0,February,2,2023
+Other Event,In-Person Wagering,"Casino Queen, Inc.",0,0,0,0,February,2,2023
+Other Event,In-Person Wagering,Elgin Riverboat Resort,0,0,0,0,February,2,2023
+Other Event,In-Person Wagering,"Fairmount Park, Inc.",0,0,0,0,February,2,2023
+Other Event,In-Person Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,February,2,2023
+Other Event,In-Person Wagering,"HC Aurora, LLC",0,0,0,0,February,2,2023
+Other Event,In-Person Wagering,"HC Joliet, LLC",0,0,0,0,February,2,2023
+Other Event,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,February,2,2023
+Other Event,In-Person Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,February,2,2023
+Other Event,Online Wagering,"Alton Casino, LLC",0,0,0,0,February,2,2023
+Other Event,Online Wagering,"Casino Queen, Inc.",0,0,0,0,February,2,2023
+Other Event,Online Wagering,Elgin Riverboat Resort,0,0,0,0,February,2,2023
+Other Event,Online Wagering,"Fairmount Park, Inc.",0,0,0,0,February,2,2023
+Other Event,Online Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,February,2,2023
+Other Event,Online Wagering,"HC Aurora, LLC",0,0,0,0,February,2,2023
+Other Event,Online Wagering,"HC Joliet, LLC",0,0,0,0,February,2,2023
+Other Event,Online Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,February,2,2023
+Other Event,Online Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,February,2,2023
+Other Event,Total,"Alton Casino, LLC",0,0,0,0,February,2,2023
+Other Event,Total,"Casino Queen, Inc.",0,0,0,0,February,2,2023
+Other Event,Total,Elgin Riverboat Resort,0,0,0,0,February,2,2023
+Other Event,Total,"Fairmount Park, Inc.",0,0,0,0,February,2,2023
+Other Event,Total,"Hawthorne Race Course, Inc.",0,0,0,0,February,2,2023
+Other Event,Total,"HC Aurora, LLC",0,0,0,0,February,2,2023
+Other Event,Total,"HC Joliet, LLC",0,0,0,0,February,2,2023
+Other Event,Total,"Midwest Gaming & Entertainment, LLC",0,0,0,0,February,2,2023
+Other Event,Total,Par-A-Dice Gaming Corporation,0,0,0,0,February,2,2023
+Professional,In-Person Wagering,"Alton Casino, LLC",13447,818742.04,16000,826841.05,March,3,2023
+Professional,In-Person Wagering,"Casino Queen, Inc.",70787,2728887.43,42367,2020045.86,March,3,2023
+Professional,In-Person Wagering,Elgin Riverboat Resort,2723,375471.41,9113,360265.82,March,3,2023
+Professional,In-Person Wagering,"Fairmount Park, Inc.",15425,1014111.05,2865,347506.46,March,3,2023
+Professional,In-Person Wagering,"Hawthorne Race Course, Inc.",20729,2180495.8,0,0,March,3,2023
+Professional,In-Person Wagering,"HC Aurora, LLC",6352,320051.02,7312,669002.45,March,3,2023
+Professional,In-Person Wagering,"HC Joliet, LLC",4748,541010.81,4222,292669.07,March,3,2023
+Professional,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",30120,4135312.21,29427,3749423.96,March,3,2023
+Professional,In-Person Wagering,Par-A-Dice Gaming Corporation,6969,277391.24,1350,74533.01,March,3,2023
+Professional,Online Wagering,"Alton Casino, LLC",0,0,0,0,March,3,2023
+Professional,Online Wagering,"Casino Queen, Inc.",3789660,114737639.7,3297473,105654593.1,March,3,2023
+Professional,Online Wagering,Elgin Riverboat Resort,96284,19313530.29,213968,22598294.58,March,3,2023
+Professional,Online Wagering,"Fairmount Park, Inc.",9722669,147089729,5527530,137260577,March,3,2023
+Professional,Online Wagering,"Hawthorne Race Course, Inc.",341298,11820775.05,270341,25186396.04,March,3,2023
+Professional,Online Wagering,"HC Aurora, LLC",55485,4784893,445037,24083166,March,3,2023
+Professional,Online Wagering,"HC Joliet, LLC",0,0,0,0,March,3,2023
+Professional,Online Wagering,"Midwest Gaming & Entertainment, LLC",340701,16594146.57,650592,42454938.97,March,3,2023
+Professional,Online Wagering,Par-A-Dice Gaming Corporation,520196,22703840.96,385964,20586473.6,March,3,2023
+Professional,Total,"Alton Casino, LLC",13447,818742.04,16000,826841.05,March,3,2023
+Professional,Total,"Casino Queen, Inc.",3860447,117466527.2,3339840,107674639,March,3,2023
+Professional,Total,Elgin Riverboat Resort,99007,19689001.7,223081,22958560.4,March,3,2023
+Professional,Total,"Fairmount Park, Inc.",9738094,148103840.1,5530395,137608083.5,March,3,2023
+Professional,Total,"Hawthorne Race Course, Inc.",362027,14001270.85,270341,25186396.04,March,3,2023
+Professional,Total,"HC Aurora, LLC",61837,5104944.02,452349,24752168.45,March,3,2023
+Professional,Total,"HC Joliet, LLC",4748,541010.81,4222,292669.07,March,3,2023
+Professional,Total,"Midwest Gaming & Entertainment, LLC",370821,20729458.78,680019,46204362.93,March,3,2023
+Professional,Total,Par-A-Dice Gaming Corporation,527165,22981232.2,387314,20661006.61,March,3,2023
+College,In-Person Wagering,"Alton Casino, LLC",9681,1733504.73,4414,504401.13,March,3,2023
+College,In-Person Wagering,"Casino Queen, Inc.",7370,985069.74,5451,646804.92,March,3,2023
+College,In-Person Wagering,Elgin Riverboat Resort,3614,401425.2,5212,209232.97,March,3,2023
+College,In-Person Wagering,"Fairmount Park, Inc.",3114,576832.5,607,181249,March,3,2023
+College,In-Person Wagering,"Hawthorne Race Course, Inc.",12113,1265012.75,0,0,March,3,2023
+College,In-Person Wagering,"HC Aurora, LLC",4242,448126.74,2116,534118.03,March,3,2023
+College,In-Person Wagering,"HC Joliet, LLC",5813,521795.61,2001,177121.97,March,3,2023
+College,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",19783,3326319.05,6975,2217778.79,March,3,2023
+College,In-Person Wagering,Par-A-Dice Gaming Corporation,2685,419646,311,57334.25,March,3,2023
+College,Online Wagering,"Alton Casino, LLC",0,0,0,0,March,3,2023
+College,Online Wagering,"Casino Queen, Inc.",2100388,66021113.62,811661,41556822.64,March,3,2023
+College,Online Wagering,Elgin Riverboat Resort,129938,24663243.33,108398,11733748.82,March,3,2023
+College,Online Wagering,"Fairmount Park, Inc.",908523,40013602,592516,45390929,March,3,2023
+College,Online Wagering,"Hawthorne Race Course, Inc.",169815,10502287.21,100668,9656708.05,March,3,2023
+College,Online Wagering,"HC Aurora, LLC",141847,8962832,102567,10567086,March,3,2023
+College,Online Wagering,"HC Joliet, LLC",0,0,0,0,March,3,2023
+College,Online Wagering,"Midwest Gaming & Entertainment, LLC",307787,18969906.52,162182,18465229.5,March,3,2023
+College,Online Wagering,Par-A-Dice Gaming Corporation,179807,12301096.78,32747,2395381.57,March,3,2023
+College,Total,"Alton Casino, LLC",9681,1733504.73,4414,504401.13,March,3,2023
+College,Total,"Casino Queen, Inc.",2107758,67006183.36,817112,42203627.56,March,3,2023
+College,Total,Elgin Riverboat Resort,133552,25064668.53,113610,11942981.79,March,3,2023
+College,Total,"Fairmount Park, Inc.",911637,40590434.5,593123,45572178,March,3,2023
+College,Total,"Hawthorne Race Course, Inc.",181928,11767299.96,100668,9656708.05,March,3,2023
+College,Total,"HC Aurora, LLC",146089,9410958.74,104683,11101204.03,March,3,2023
+College,Total,"HC Joliet, LLC",5813,521795.61,2001,177121.97,March,3,2023
+College,Total,"Midwest Gaming & Entertainment, LLC",327570,22296225.57,169157,20683008.29,March,3,2023
+College,Total,Par-A-Dice Gaming Corporation,182492,12720742.78,33058,2452715.82,March,3,2023
+Motor Race,In-Person Wagering,"Alton Casino, LLC",292,10439.25,51,1668.97,March,3,2023
+Motor Race,In-Person Wagering,"Casino Queen, Inc.",316,9125.4,94,2215.43,March,3,2023
+Motor Race,In-Person Wagering,Elgin Riverboat Resort,123,1153,11,117.9,March,3,2023
+Motor Race,In-Person Wagering,"Fairmount Park, Inc.",182,4843.75,0,0,March,3,2023
+Motor Race,In-Person Wagering,"Hawthorne Race Course, Inc.",41,3568,0,0,March,3,2023
+Motor Race,In-Person Wagering,"HC Aurora, LLC",54,920,34,493,March,3,2023
+Motor Race,In-Person Wagering,"HC Joliet, LLC",118,1511.87,113,4720.04,March,3,2023
+Motor Race,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",153,9750.03,63,3123.49,March,3,2023
+Motor Race,In-Person Wagering,Par-A-Dice Gaming Corporation,22,270,0,0,March,3,2023
+Motor Race,Online Wagering,"Alton Casino, LLC",0,0,0,0,March,3,2023
+Motor Race,Online Wagering,"Casino Queen, Inc.",3640,70018.9,41895,503660.74,March,3,2023
+Motor Race,Online Wagering,Elgin Riverboat Resort,2978,92578.87,2353,75503.63,March,3,2023
+Motor Race,Online Wagering,"Fairmount Park, Inc.",33589,524635,2714,48498,March,3,2023
+Motor Race,Online Wagering,"Hawthorne Race Course, Inc.",1439,32224.78,187,4170.75,March,3,2023
+Motor Race,Online Wagering,"HC Aurora, LLC",2699,32409,4365,91480,March,3,2023
+Motor Race,Online Wagering,"HC Joliet, LLC",0,0,0,0,March,3,2023
+Motor Race,Online Wagering,"Midwest Gaming & Entertainment, LLC",4784,67144.07,2469,54806.61,March,3,2023
+Motor Race,Online Wagering,Par-A-Dice Gaming Corporation,2649,29713.74,1152,14082.01,March,3,2023
+Motor Race,Total,"Alton Casino, LLC",292,10439.25,51,1668.97,March,3,2023
+Motor Race,Total,"Casino Queen, Inc.",3956,79144.3,41989,505876.17,March,3,2023
+Motor Race,Total,Elgin Riverboat Resort,3101,93731.87,2364,75621.53,March,3,2023
+Motor Race,Total,"Fairmount Park, Inc.",33771,529478.75,2714,48498,March,3,2023
+Motor Race,Total,"Hawthorne Race Course, Inc.",1480,35792.78,187,4170.75,March,3,2023
+Motor Race,Total,"HC Aurora, LLC",2753,33329,4399,91973,March,3,2023
+Motor Race,Total,"HC Joliet, LLC",118,1511.87,113,4720.04,March,3,2023
+Motor Race,Total,"Midwest Gaming & Entertainment, LLC",4937,76894.1,2532,57930.1,March,3,2023
+Motor Race,Total,Par-A-Dice Gaming Corporation,2671,29983.74,1152,14082.01,March,3,2023
+Other Event,In-Person Wagering,"Alton Casino, LLC",0,0,0,0,March,3,2023
+Other Event,In-Person Wagering,"Casino Queen, Inc.",0,0,0,0,March,3,2023
+Other Event,In-Person Wagering,Elgin Riverboat Resort,0,0,0,0,March,3,2023
+Other Event,In-Person Wagering,"Fairmount Park, Inc.",0,0,0,0,March,3,2023
+Other Event,In-Person Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,March,3,2023
+Other Event,In-Person Wagering,"HC Aurora, LLC",0,0,0,0,March,3,2023
+Other Event,In-Person Wagering,"HC Joliet, LLC",0,0,0,0,March,3,2023
+Other Event,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,March,3,2023
+Other Event,In-Person Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,March,3,2023
+Other Event,Online Wagering,"Alton Casino, LLC",0,0,0,0,March,3,2023
+Other Event,Online Wagering,"Casino Queen, Inc.",0,0,0,0,March,3,2023
+Other Event,Online Wagering,Elgin Riverboat Resort,0,0,0,0,March,3,2023
+Other Event,Online Wagering,"Fairmount Park, Inc.",0,0,0,0,March,3,2023
+Other Event,Online Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,March,3,2023
+Other Event,Online Wagering,"HC Aurora, LLC",0,0,0,0,March,3,2023
+Other Event,Online Wagering,"HC Joliet, LLC",0,0,0,0,March,3,2023
+Other Event,Online Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,March,3,2023
+Other Event,Online Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,March,3,2023
+Other Event,Total,"Alton Casino, LLC",0,0,0,0,March,3,2023
+Other Event,Total,"Casino Queen, Inc.",0,0,0,0,March,3,2023
+Other Event,Total,Elgin Riverboat Resort,0,0,0,0,March,3,2023
+Other Event,Total,"Fairmount Park, Inc.",0,0,0,0,March,3,2023
+Other Event,Total,"Hawthorne Race Course, Inc.",0,0,0,0,March,3,2023
+Other Event,Total,"HC Aurora, LLC",0,0,0,0,March,3,2023
+Other Event,Total,"HC Joliet, LLC",0,0,0,0,March,3,2023
+Other Event,Total,"Midwest Gaming & Entertainment, LLC",0,0,0,0,March,3,2023
+Other Event,Total,Par-A-Dice Gaming Corporation,0,0,0,0,March,3,2023
+Professional,In-Person Wagering,"Alton Casino, LLC",16210,1919114.49,25138,1584217.55,April,4,2023
+Professional,In-Person Wagering,"Casino Queen, Inc.",63585,2980991.42,43870,2719663.16,April,4,2023
+Professional,In-Person Wagering,Elgin Riverboat Resort,4736,747037.88,12768,624383.99,April,4,2023
+Professional,In-Person Wagering,"Fairmount Park, Inc.",13947,1263323.27,3323,352182.23,April,4,2023
+Professional,In-Person Wagering,"Hawthorne Race Course, Inc.",23901,1870436.55,0,0,April,4,2023
+Professional,In-Person Wagering,"HC Aurora, LLC",8712,569957.82,8227,823295.73,April,4,2023
+Professional,In-Person Wagering,"HC Joliet, LLC",7273,716916.67,6313,384005.23,April,4,2023
+Professional,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",33557,5797568.62,29887,4543200.41,April,4,2023
+Professional,In-Person Wagering,Par-A-Dice Gaming Corporation,5791,478947.81,1250,119826.18,April,4,2023
+Professional,Online Wagering,"Alton Casino, LLC",0,0,0,0,April,4,2023
+Professional,Online Wagering,"Casino Queen, Inc.",3893254,131892869.1,4276035,136675437.6,April,4,2023
+Professional,Online Wagering,Elgin Riverboat Resort,145765,33749951.76,324862,38411547.33,April,4,2023
+Professional,Online Wagering,"Fairmount Park, Inc.",9734146,153506802.1,5501444,149726890.1,April,4,2023
+Professional,Online Wagering,"Hawthorne Race Course, Inc.",472912,17713451.57,304528,28261792.45,April,4,2023
+Professional,Online Wagering,"HC Aurora, LLC",104765,8046745,400887,24443643,April,4,2023
+Professional,Online Wagering,"HC Joliet, LLC",0,0,0,0,April,4,2023
+Professional,Online Wagering,"Midwest Gaming & Entertainment, LLC",443436,26717102.28,773110,52114664.61,April,4,2023
+Professional,Online Wagering,Par-A-Dice Gaming Corporation,462440,24142989.06,469552,23215202.58,April,4,2023
+Professional,Total,"Alton Casino, LLC",16210,1919114.49,25138,1584217.55,April,4,2023
+Professional,Total,"Casino Queen, Inc.",3956839,134873860.5,4319905,139395100.7,April,4,2023
+Professional,Total,Elgin Riverboat Resort,150501,34496989.64,337630,39035931.32,April,4,2023
+Professional,Total,"Fairmount Park, Inc.",9748093,154770125.3,5504767,150079072.3,April,4,2023
+Professional,Total,"Hawthorne Race Course, Inc.",496813,19583888.12,304528,28261792.45,April,4,2023
+Professional,Total,"HC Aurora, LLC",113477,8616702.82,409114,25266938.73,April,4,2023
+Professional,Total,"HC Joliet, LLC",7273,716916.67,6313,384005.23,April,4,2023
+Professional,Total,"Midwest Gaming & Entertainment, LLC",476993,32514670.9,802997,56657865.02,April,4,2023
+Professional,Total,Par-A-Dice Gaming Corporation,468231,24621936.87,470802,23335028.76,April,4,2023
+College,In-Person Wagering,"Alton Casino, LLC",1020,293421.54,346,46901.5,April,4,2023
+College,In-Person Wagering,"Casino Queen, Inc.",510,101405.24,444,33561.03,April,4,2023
+College,In-Person Wagering,Elgin Riverboat Resort,266,55541.5,247,24676.5,April,4,2023
+College,In-Person Wagering,"Fairmount Park, Inc.",222,50424,24,21511,April,4,2023
+College,In-Person Wagering,"Hawthorne Race Course, Inc.",1783,133313.5,0,0,April,4,2023
+College,In-Person Wagering,"HC Aurora, LLC",511,82643.77,91,27009.34,April,4,2023
+College,In-Person Wagering,"HC Joliet, LLC",681,59021.79,150,10366.88,April,4,2023
+College,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",1017,312751.32,361,105927.82,April,4,2023
+College,In-Person Wagering,Par-A-Dice Gaming Corporation,175,17251,26,14622,April,4,2023
+College,Online Wagering,"Alton Casino, LLC",0,0,0,0,April,4,2023
+College,Online Wagering,"Casino Queen, Inc.",108412,4677070.65,57758,2765127.5,April,4,2023
+College,Online Wagering,Elgin Riverboat Resort,8181,1250949.45,5480,473865.88,April,4,2023
+College,Online Wagering,"Fairmount Park, Inc.",82276,3096402.58,36540,1800883.47,April,4,2023
+College,Online Wagering,"Hawthorne Race Course, Inc.",13883,812046.61,6073,461069.04,April,4,2023
+College,Online Wagering,"HC Aurora, LLC",9173,633223,7435,527413,April,4,2023
+College,Online Wagering,"HC Joliet, LLC",0,0,0,0,April,4,2023
+College,Online Wagering,"Midwest Gaming & Entertainment, LLC",15311,1297872.95,11725,932665.15,April,4,2023
+College,Online Wagering,Par-A-Dice Gaming Corporation,12412,797727.31,5160,241439.28,April,4,2023
+College,Total,"Alton Casino, LLC",1020,293421.54,346,46901.5,April,4,2023
+College,Total,"Casino Queen, Inc.",108922,4778475.89,58202,2798688.53,April,4,2023
+College,Total,Elgin Riverboat Resort,8447,1306490.95,5727,498542.38,April,4,2023
+College,Total,"Fairmount Park, Inc.",82498,3146826.58,36564,1822394.47,April,4,2023
+College,Total,"Hawthorne Race Course, Inc.",15666,945360.11,6073,461069.04,April,4,2023
+College,Total,"HC Aurora, LLC",9684,715866.77,7526,554422.34,April,4,2023
+College,Total,"HC Joliet, LLC",681,59021.79,150,10366.88,April,4,2023
+College,Total,"Midwest Gaming & Entertainment, LLC",16328,1610624.27,12086,1038592.97,April,4,2023
+College,Total,Par-A-Dice Gaming Corporation,12587,814978.31,5186,256061.28,April,4,2023
+Motor Race,In-Person Wagering,"Alton Casino, LLC",287,6729.72,29,1550.12,April,4,2023
+Motor Race,In-Person Wagering,"Casino Queen, Inc.",277,3960.85,104,1553.1,April,4,2023
+Motor Race,In-Person Wagering,Elgin Riverboat Resort,121,1006.99,17,49.45,April,4,2023
+Motor Race,In-Person Wagering,"Fairmount Park, Inc.",195,5072,0,0,April,4,2023
+Motor Race,In-Person Wagering,"Hawthorne Race Course, Inc.",25,2195,0,0,April,4,2023
+Motor Race,In-Person Wagering,"HC Aurora, LLC",29,575,12,160,April,4,2023
+Motor Race,In-Person Wagering,"HC Joliet, LLC",142,2136.45,75,4051.97,April,4,2023
+Motor Race,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",134,10287.86,27,1768.84,April,4,2023
+Motor Race,In-Person Wagering,Par-A-Dice Gaming Corporation,24,490,0,0,April,4,2023
+Motor Race,Online Wagering,"Alton Casino, LLC",0,0,0,0,April,4,2023
+Motor Race,Online Wagering,"Casino Queen, Inc.",1683,50746.43,32457,378047.21,April,4,2023
+Motor Race,Online Wagering,Elgin Riverboat Resort,2827,88296.79,1951,72921.37,April,4,2023
+Motor Race,Online Wagering,"Fairmount Park, Inc.",23299,327639.79,2773,42077.86,April,4,2023
+Motor Race,Online Wagering,"Hawthorne Race Course, Inc.",1222,19997.3,164,5309.08,April,4,2023
+Motor Race,Online Wagering,"HC Aurora, LLC",2350,28603,3098,77994,April,4,2023
+Motor Race,Online Wagering,"HC Joliet, LLC",0,0,0,0,April,4,2023
+Motor Race,Online Wagering,"Midwest Gaming & Entertainment, LLC",3892,57206.01,2114,63274.59,April,4,2023
+Motor Race,Online Wagering,Par-A-Dice Gaming Corporation,2402,35353.88,1016,10620.59,April,4,2023
+Motor Race,Total,"Alton Casino, LLC",287,6729.72,29,1550.12,April,4,2023
+Motor Race,Total,"Casino Queen, Inc.",1960,54707.28,32561,379600.31,April,4,2023
+Motor Race,Total,Elgin Riverboat Resort,2948,89303.78,1968,72970.82,April,4,2023
+Motor Race,Total,"Fairmount Park, Inc.",23494,332711.79,2773,42077.86,April,4,2023
+Motor Race,Total,"Hawthorne Race Course, Inc.",1247,22192.3,164,5309.08,April,4,2023
+Motor Race,Total,"HC Aurora, LLC",2379,29178,3110,78154,April,4,2023
+Motor Race,Total,"HC Joliet, LLC",142,2136.45,75,4051.97,April,4,2023
+Motor Race,Total,"Midwest Gaming & Entertainment, LLC",4026,67493.87,2141,65043.43,April,4,2023
+Motor Race,Total,Par-A-Dice Gaming Corporation,2426,35843.88,1016,10620.59,April,4,2023
+Other Event,In-Person Wagering,"Alton Casino, LLC",0,0,0,0,April,4,2023
+Other Event,In-Person Wagering,"Casino Queen, Inc.",0,0,0,0,April,4,2023
+Other Event,In-Person Wagering,Elgin Riverboat Resort,0,0,0,0,April,4,2023
+Other Event,In-Person Wagering,"Fairmount Park, Inc.",0,0,0,0,April,4,2023
+Other Event,In-Person Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,April,4,2023
+Other Event,In-Person Wagering,"HC Aurora, LLC",0,0,0,0,April,4,2023
+Other Event,In-Person Wagering,"HC Joliet, LLC",0,0,0,0,April,4,2023
+Other Event,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,April,4,2023
+Other Event,In-Person Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,April,4,2023
+Other Event,Online Wagering,"Alton Casino, LLC",0,0,0,0,April,4,2023
+Other Event,Online Wagering,"Casino Queen, Inc.",0,0,0,0,April,4,2023
+Other Event,Online Wagering,Elgin Riverboat Resort,0,0,0,0,April,4,2023
+Other Event,Online Wagering,"Fairmount Park, Inc.",0,0,0,0,April,4,2023
+Other Event,Online Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,April,4,2023
+Other Event,Online Wagering,"HC Aurora, LLC",0,0,0,0,April,4,2023
+Other Event,Online Wagering,"HC Joliet, LLC",0,0,0,0,April,4,2023
+Other Event,Online Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,April,4,2023
+Other Event,Online Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,April,4,2023
+Other Event,Total,"Alton Casino, LLC",0,0,0,0,April,4,2023
+Other Event,Total,"Casino Queen, Inc.",0,0,0,0,April,4,2023
+Other Event,Total,Elgin Riverboat Resort,0,0,0,0,April,4,2023
+Other Event,Total,"Fairmount Park, Inc.",0,0,0,0,April,4,2023
+Other Event,Total,"Hawthorne Race Course, Inc.",0,0,0,0,April,4,2023
+Other Event,Total,"HC Aurora, LLC",0,0,0,0,April,4,2023
+Other Event,Total,"HC Joliet, LLC",0,0,0,0,April,4,2023
+Other Event,Total,"Midwest Gaming & Entertainment, LLC",0,0,0,0,April,4,2023
+Other Event,Total,Par-A-Dice Gaming Corporation,0,0,0,0,April,4,2023
+Professional,In-Person Wagering,"Alton Casino, LLC",12195,1540611.17,24518,1208756.25,May,5,2023
+Professional,In-Person Wagering,"Casino Queen, Inc.",58413,3140824.77,37962,2076005.86,May,5,2023
+Professional,In-Person Wagering,Elgin Riverboat Resort,4628,734410.39,10655,484706.19,May,5,2023
+Professional,In-Person Wagering,"Fairmount Park, Inc.",14478,1251669.16,2969,239129.58,May,5,2023
+Professional,In-Person Wagering,"Hawthorne Race Course, Inc.",21480,1748457.95,0,0,May,5,2023
+Professional,In-Person Wagering,"HC Aurora, LLC",6602,447038.55,7982,872349.95,May,5,2023
+Professional,In-Person Wagering,"HC Joliet, LLC",5674,605592.72,6322,409757.1,May,5,2023
+Professional,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",28877,4901670.24,32688,4043290.91,May,5,2023
+Professional,In-Person Wagering,Par-A-Dice Gaming Corporation,3928,258951.36,784,48526.14,May,5,2023
+Professional,Online Wagering,"Alton Casino, LLC",0,0,0,0,May,5,2023
+Professional,Online Wagering,"Casino Queen, Inc.",3062298,113266235.9,4221950,142489217.6,May,5,2023
+Professional,Online Wagering,Elgin Riverboat Resort,122935,26736757.83,301831,37576769.31,May,5,2023
+Professional,Online Wagering,"Fairmount Park, Inc.",8598776,144822621.4,4761078,143236093.7,May,5,2023
+Professional,Online Wagering,"Hawthorne Race Course, Inc.",468508,16833490.15,286137,28443821.32,May,5,2023
+Professional,Online Wagering,"HC Aurora, LLC",81525,6907151,308659,20367413,May,5,2023
+Professional,Online Wagering,"HC Joliet, LLC",0,0,0,0,May,5,2023
+Professional,Online Wagering,"Midwest Gaming & Entertainment, LLC",357209,19045515.17,729207,47499364.05,May,5,2023
+Professional,Online Wagering,Par-A-Dice Gaming Corporation,389738,21098394.91,480486,26810336.69,May,5,2023
+Professional,Total,"Alton Casino, LLC",12195,1540611.17,24518,1208756.25,May,5,2023
+Professional,Total,"Casino Queen, Inc.",3120711,116407060.6,4259912,144565223.4,May,5,2023
+Professional,Total,Elgin Riverboat Resort,127563,27471168.22,312486,38061475.5,May,5,2023
+Professional,Total,"Fairmount Park, Inc.",8613254,146074290.6,4764047,143475223.2,May,5,2023
+Professional,Total,"Hawthorne Race Course, Inc.",489988,18581948.1,286137,28443821.32,May,5,2023
+Professional,Total,"HC Aurora, LLC",88127,7354189.55,316641,21239762.95,May,5,2023
+Professional,Total,"HC Joliet, LLC",5674,605592.72,6322,409757.1,May,5,2023
+Professional,Total,"Midwest Gaming & Entertainment, LLC",386086,23947185.41,761895,51542654.96,May,5,2023
+Professional,Total,Par-A-Dice Gaming Corporation,393666,21357346.27,481270,26858862.83,May,5,2023
+College,In-Person Wagering,"Alton Casino, LLC",40,1036.17,8,95,May,5,2023
+College,In-Person Wagering,"Casino Queen, Inc.",21,2091.95,72,17608.42,May,5,2023
+College,In-Person Wagering,Elgin Riverboat Resort,0,0,7,200,May,5,2023
+College,In-Person Wagering,"Fairmount Park, Inc.",340,18,0,0,May,5,2023
+College,In-Person Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,May,5,2023
+College,In-Person Wagering,"HC Aurora, LLC",6,100,7,107.08,May,5,2023
+College,In-Person Wagering,"HC Joliet, LLC",4,155,0,0,May,5,2023
+College,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",52,2821,3,1282.49,May,5,2023
+College,In-Person Wagering,Par-A-Dice Gaming Corporation,1,55,0,0,May,5,2023
+College,Online Wagering,"Alton Casino, LLC",0,0,0,0,May,5,2023
+College,Online Wagering,"Casino Queen, Inc.",13553,543020.79,211,3216.98,May,5,2023
+College,Online Wagering,Elgin Riverboat Resort,26,10108,388,64735.18,May,5,2023
+College,Online Wagering,"Fairmount Park, Inc.",1140,106154.35,0,0,May,5,2023
+College,Online Wagering,"Hawthorne Race Course, Inc.",107,1837.38,0,0,May,5,2023
+College,Online Wagering,"HC Aurora, LLC",323,12779,38,1460,May,5,2023
+College,Online Wagering,"HC Joliet, LLC",0,0,0,0,May,5,2023
+College,Online Wagering,"Midwest Gaming & Entertainment, LLC",918,40704.46,260,4096.55,May,5,2023
+College,Online Wagering,Par-A-Dice Gaming Corporation,1677,227537.04,854,70416.97,May,5,2023
+College,Total,"Alton Casino, LLC",40,1036.17,8,95,May,5,2023
+College,Total,"Casino Queen, Inc.",13574,545112.74,283,20825.4,May,5,2023
+College,Total,Elgin Riverboat Resort,26,10108,395,64935.18,May,5,2023
+College,Total,"Fairmount Park, Inc.",1480,106172.35,0,0,May,5,2023
+College,Total,"Hawthorne Race Course, Inc.",107,1837.38,0,0,May,5,2023
+College,Total,"HC Aurora, LLC",329,12879,45,1567.08,May,5,2023
+College,Total,"HC Joliet, LLC",4,155,0,0,May,5,2023
+College,Total,"Midwest Gaming & Entertainment, LLC",970,43525.46,263,5379.04,May,5,2023
+College,Total,Par-A-Dice Gaming Corporation,1678,227592.04,854,70416.97,May,5,2023
+Motor Race,In-Person Wagering,"Alton Casino, LLC",377,6887.03,32,460.26,May,5,2023
+Motor Race,In-Person Wagering,"Casino Queen, Inc.",281,5680.87,86,1754,May,5,2023
+Motor Race,In-Person Wagering,Elgin Riverboat Resort,93,690.5,43,128.65,May,5,2023
+Motor Race,In-Person Wagering,"Fairmount Park, Inc.",154,4605.5,4,210,May,5,2023
+Motor Race,In-Person Wagering,"Hawthorne Race Course, Inc.",37,3310.5,0,0,May,5,2023
+Motor Race,In-Person Wagering,"HC Aurora, LLC",22,175,3,40,May,5,2023
+Motor Race,In-Person Wagering,"HC Joliet, LLC",174,2545.24,59,979.25,May,5,2023
+Motor Race,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",123,6058.76,33,3345.6,May,5,2023
+Motor Race,In-Person Wagering,Par-A-Dice Gaming Corporation,23,665,1,5,May,5,2023
+Motor Race,Online Wagering,"Alton Casino, LLC",0,0,0,0,May,5,2023
+Motor Race,Online Wagering,"Casino Queen, Inc.",2108,36782.13,38309,474072.12,May,5,2023
+Motor Race,Online Wagering,Elgin Riverboat Resort,2611,113451.38,1890,96592.06,May,5,2023
+Motor Race,Online Wagering,"Fairmount Park, Inc.",24065,334728.41,3116,52455.05,May,5,2023
+Motor Race,Online Wagering,"Hawthorne Race Course, Inc.",1295,18092.03,144,4288.53,May,5,2023
+Motor Race,Online Wagering,"HC Aurora, LLC",1990,33741,2845,58281,May,5,2023
+Motor Race,Online Wagering,"HC Joliet, LLC",0,0,0,0,May,5,2023
+Motor Race,Online Wagering,"Midwest Gaming & Entertainment, LLC",4909,79961.24,2410,74540.73,May,5,2023
+Motor Race,Online Wagering,Par-A-Dice Gaming Corporation,2025,29109.4,838,15515.51,May,5,2023
+Motor Race,Total,"Alton Casino, LLC",377,6887.03,32,460.26,May,5,2023
+Motor Race,Total,"Casino Queen, Inc.",2389,42463,38395,475826.12,May,5,2023
+Motor Race,Total,Elgin Riverboat Resort,2704,114141.88,1933,96720.71,May,5,2023
+Motor Race,Total,"Fairmount Park, Inc.",24219,339333.91,3120,52665.05,May,5,2023
+Motor Race,Total,"Hawthorne Race Course, Inc.",1332,21402.53,144,4288.53,May,5,2023
+Motor Race,Total,"HC Aurora, LLC",2012,33916,2848,58321,May,5,2023
+Motor Race,Total,"HC Joliet, LLC",174,2545.24,59,979.25,May,5,2023
+Motor Race,Total,"Midwest Gaming & Entertainment, LLC",5032,86020,2443,77886.33,May,5,2023
+Motor Race,Total,Par-A-Dice Gaming Corporation,2048,29774.4,839,15520.51,May,5,2023
+Other Event,In-Person Wagering,"Alton Casino, LLC",0,0,0,0,May,5,2023
+Other Event,In-Person Wagering,"Casino Queen, Inc.",0,0,0,0,May,5,2023
+Other Event,In-Person Wagering,Elgin Riverboat Resort,0,0,0,0,May,5,2023
+Other Event,In-Person Wagering,"Fairmount Park, Inc.",0,0,0,0,May,5,2023
+Other Event,In-Person Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,May,5,2023
+Other Event,In-Person Wagering,"HC Aurora, LLC",0,0,0,0,May,5,2023
+Other Event,In-Person Wagering,"HC Joliet, LLC",0,0,0,0,May,5,2023
+Other Event,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,May,5,2023
+Other Event,In-Person Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,May,5,2023
+Other Event,Online Wagering,"Alton Casino, LLC",0,0,0,0,May,5,2023
+Other Event,Online Wagering,"Casino Queen, Inc.",0,0,0,0,May,5,2023
+Other Event,Online Wagering,Elgin Riverboat Resort,0,0,0,0,May,5,2023
+Other Event,Online Wagering,"Fairmount Park, Inc.",0,0,0,0,May,5,2023
+Other Event,Online Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,May,5,2023
+Other Event,Online Wagering,"HC Aurora, LLC",0,0,0,0,May,5,2023
+Other Event,Online Wagering,"HC Joliet, LLC",0,0,0,0,May,5,2023
+Other Event,Online Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,May,5,2023
+Other Event,Online Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,May,5,2023
+Other Event,Total,"Alton Casino, LLC",0,0,0,0,May,5,2023
+Other Event,Total,"Casino Queen, Inc.",0,0,0,0,May,5,2023
+Other Event,Total,Elgin Riverboat Resort,0,0,0,0,May,5,2023
+Other Event,Total,"Fairmount Park, Inc.",0,0,0,0,May,5,2023
+Other Event,Total,"Hawthorne Race Course, Inc.",0,0,0,0,May,5,2023
+Other Event,Total,"HC Aurora, LLC",0,0,0,0,May,5,2023
+Other Event,Total,"HC Joliet, LLC",0,0,0,0,May,5,2023
+Other Event,Total,"Midwest Gaming & Entertainment, LLC",0,0,0,0,May,5,2023
+Other Event,Total,Par-A-Dice Gaming Corporation,0,0,0,0,May,5,2023
+Professional,In-Person Wagering,"Alton Casino, LLC",12209,1279642.37,16596,823006.93,June,6,2023
+Professional,In-Person Wagering,"Casino Queen, Inc.",44774,2225572.64,32169,1574986.16,June,6,2023
+Professional,In-Person Wagering,Elgin Riverboat Resort,3840,461798.13,11904,384871.18,June,6,2023
+Professional,In-Person Wagering,"Fairmount Park, Inc.",9514,1022874.03,1849,245858.97,June,6,2023
+Professional,In-Person Wagering,"Hawthorne Race Course, Inc.",19099,1504908.05,0,0,June,6,2023
+Professional,In-Person Wagering,"HC Aurora, LLC",6332,394334.39,5127,509120.63,June,6,2023
+Professional,In-Person Wagering,"HC Joliet, LLC",5150,493237.22,4402,256424.35,June,6,2023
+Professional,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",24495,3684616.39,24441,2581198.05,June,6,2023
+Professional,In-Person Wagering,Par-A-Dice Gaming Corporation,3218,296849.01,609,95420.24,June,6,2023
+Professional,Online Wagering,"Alton Casino, LLC",0,0,0,0,June,6,2023
+Professional,Online Wagering,"Casino Queen, Inc.",2791777,104613358.5,3232990,120423098.2,June,6,2023
+Professional,Online Wagering,Elgin Riverboat Resort,95015,17825133.01,274656,27726090.33,June,6,2023
+Professional,Online Wagering,"Fairmount Park, Inc.",5886114,101916064.1,3828130,118762458.1,June,6,2023
+Professional,Online Wagering,"Hawthorne Race Course, Inc.",245345,11975675.36,209205,28932153.87,June,6,2023
+Professional,Online Wagering,"HC Aurora, LLC",58576,5181605,231815,16703655,June,6,2023
+Professional,Online Wagering,"HC Joliet, LLC",0,0,0,0,June,6,2023
+Professional,Online Wagering,"Midwest Gaming & Entertainment, LLC",312707,15505801.67,612100,38247870.1,June,6,2023
+Professional,Online Wagering,Par-A-Dice Gaming Corporation,388512,15378397.22,445108,19094072.54,June,6,2023
+Professional,Total,"Alton Casino, LLC",12209,1279642.37,16596,823006.93,June,6,2023
+Professional,Total,"Casino Queen, Inc.",2836551,106838931.2,3265159,121998084.3,June,6,2023
+Professional,Total,Elgin Riverboat Resort,98855,18286931.14,286560,28110961.51,June,6,2023
+Professional,Total,"Fairmount Park, Inc.",5895628,102938938.2,3829979,119008317,June,6,2023
+Professional,Total,"Hawthorne Race Course, Inc.",264444,13480583.41,209205,28932153.87,June,6,2023
+Professional,Total,"HC Aurora, LLC",64908,5575939.39,236942,17212775.63,June,6,2023
+Professional,Total,"HC Joliet, LLC",5150,493237.22,4402,256424.35,June,6,2023
+Professional,Total,"Midwest Gaming & Entertainment, LLC",337202,19190418.06,636541,40829068.15,June,6,2023
+Professional,Total,Par-A-Dice Gaming Corporation,391730,15675246.23,445717,19189492.78,June,6,2023
+College,In-Person Wagering,"Alton Casino, LLC",143,20825.62,34,1818.37,June,6,2023
+College,In-Person Wagering,"Casino Queen, Inc.",172,88170.79,146,42927.71,June,6,2023
+College,In-Person Wagering,Elgin Riverboat Resort,0,0,9,1693,June,6,2023
+College,In-Person Wagering,"Fairmount Park, Inc.",31,1509.5,0,0,June,6,2023
+College,In-Person Wagering,"Hawthorne Race Course, Inc.",2,140,0,0,June,6,2023
+College,In-Person Wagering,"HC Aurora, LLC",25,1526.61,23,762.08,June,6,2023
+College,In-Person Wagering,"HC Joliet, LLC",63,4604.01,11,451,June,6,2023
+College,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",177,22393.89,37,2107.82,June,6,2023
+College,In-Person Wagering,Par-A-Dice Gaming Corporation,1,60,0,0,June,6,2023
+College,Online Wagering,"Alton Casino, LLC",0,0,0,0,June,6,2023
+College,Online Wagering,"Casino Queen, Inc.",42624,3289400.85,323,31833.47,June,6,2023
+College,Online Wagering,Elgin Riverboat Resort,90,17567.3,319,41307.74,June,6,2023
+College,Online Wagering,"Fairmount Park, Inc.",1506,124813.22,0,0,June,6,2023
+College,Online Wagering,"Hawthorne Race Course, Inc.",159,9747.46,0,0,June,6,2023
+College,Online Wagering,"HC Aurora, LLC",2223,119148,931,44776,June,6,2023
+College,Online Wagering,"HC Joliet, LLC",0,0,0,0,June,6,2023
+College,Online Wagering,"Midwest Gaming & Entertainment, LLC",4874,321767.85,1581,154826.47,June,6,2023
+College,Online Wagering,Par-A-Dice Gaming Corporation,3292,218024.47,1100,71929.03,June,6,2023
+College,Total,"Alton Casino, LLC",143,20825.62,34,1818.37,June,6,2023
+College,Total,"Casino Queen, Inc.",42796,3377571.64,469,74761.18,June,6,2023
+College,Total,Elgin Riverboat Resort,90,17567.3,328,43000.74,June,6,2023
+College,Total,"Fairmount Park, Inc.",1537,126322.72,0,0,June,6,2023
+College,Total,"Hawthorne Race Course, Inc.",161,9887.46,0,0,June,6,2023
+College,Total,"HC Aurora, LLC",2248,120674.61,954,45538.08,June,6,2023
+College,Total,"HC Joliet, LLC",63,4604.01,11,451,June,6,2023
+College,Total,"Midwest Gaming & Entertainment, LLC",5051,344161.74,1618,156934.29,June,6,2023
+College,Total,Par-A-Dice Gaming Corporation,3293,218084.47,1100,71929.03,June,6,2023
+Motor Race,In-Person Wagering,"Alton Casino, LLC",173,2872.66,14,151.14,June,6,2023
+Motor Race,In-Person Wagering,"Casino Queen, Inc.",274,6243.27,158,2435.03,June,6,2023
+Motor Race,In-Person Wagering,Elgin Riverboat Resort,50,1120.6,13,481.5,June,6,2023
+Motor Race,In-Person Wagering,"Fairmount Park, Inc.",136,2683.75,0,0,June,6,2023
+Motor Race,In-Person Wagering,"Hawthorne Race Course, Inc.",20,1693,0,0,June,6,2023
+Motor Race,In-Person Wagering,"HC Aurora, LLC",18,205,4,90,June,6,2023
+Motor Race,In-Person Wagering,"HC Joliet, LLC",99,1935.07,59,1007.7,June,6,2023
+Motor Race,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",56,3527.27,29,1197.41,June,6,2023
+Motor Race,In-Person Wagering,Par-A-Dice Gaming Corporation,16,139.25,0,0,June,6,2023
+Motor Race,Online Wagering,"Alton Casino, LLC",0,0,0,0,June,6,2023
+Motor Race,Online Wagering,"Casino Queen, Inc.",1644,47538.45,23907,314203.62,June,6,2023
+Motor Race,Online Wagering,Elgin Riverboat Resort,1982,66968.87,1540,84476.6,June,6,2023
+Motor Race,Online Wagering,"Fairmount Park, Inc.",15670,198973.52,1505,28889.1,June,6,2023
+Motor Race,Online Wagering,"Hawthorne Race Course, Inc.",759,15546.49,53,1010.36,June,6,2023
+Motor Race,Online Wagering,"HC Aurora, LLC",1760,28340,2268,47748,June,6,2023
+Motor Race,Online Wagering,"HC Joliet, LLC",0,0,0,0,June,6,2023
+Motor Race,Online Wagering,"Midwest Gaming & Entertainment, LLC",3490,56311.34,1580,65513.61,June,6,2023
+Motor Race,Online Wagering,Par-A-Dice Gaming Corporation,2063,26066.64,710,9093.94,June,6,2023
+Motor Race,Total,"Alton Casino, LLC",173,2872.66,14,151.14,June,6,2023
+Motor Race,Total,"Casino Queen, Inc.",1918,53781.72,24065,316638.65,June,6,2023
+Motor Race,Total,Elgin Riverboat Resort,2032,68089.47,1553,84958.1,June,6,2023
+Motor Race,Total,"Fairmount Park, Inc.",15806,201657.27,1505,28889.1,June,6,2023
+Motor Race,Total,"Hawthorne Race Course, Inc.",779,17239.49,53,1010.36,June,6,2023
+Motor Race,Total,"HC Aurora, LLC",1778,28545,2272,47838,June,6,2023
+Motor Race,Total,"HC Joliet, LLC",99,1935.07,59,1007.7,June,6,2023
+Motor Race,Total,"Midwest Gaming & Entertainment, LLC",3546,59838.61,1609,66711.02,June,6,2023
+Motor Race,Total,Par-A-Dice Gaming Corporation,2079,26205.89,710,9093.94,June,6,2023
+Other Event,In-Person Wagering,"Alton Casino, LLC",0,0,0,0,June,6,2023
+Other Event,In-Person Wagering,"Casino Queen, Inc.",0,0,0,0,June,6,2023
+Other Event,In-Person Wagering,Elgin Riverboat Resort,0,0,0,0,June,6,2023
+Other Event,In-Person Wagering,"Fairmount Park, Inc.",0,0,0,0,June,6,2023
+Other Event,In-Person Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,June,6,2023
+Other Event,In-Person Wagering,"HC Aurora, LLC",0,0,0,0,June,6,2023
+Other Event,In-Person Wagering,"HC Joliet, LLC",0,0,0,0,June,6,2023
+Other Event,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,June,6,2023
+Other Event,In-Person Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,June,6,2023
+Other Event,Online Wagering,"Alton Casino, LLC",0,0,0,0,June,6,2023
+Other Event,Online Wagering,"Casino Queen, Inc.",0,0,0,0,June,6,2023
+Other Event,Online Wagering,Elgin Riverboat Resort,0,0,0,0,June,6,2023
+Other Event,Online Wagering,"Fairmount Park, Inc.",0,0,0,0,June,6,2023
+Other Event,Online Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,June,6,2023
+Other Event,Online Wagering,"HC Aurora, LLC",0,0,0,0,June,6,2023
+Other Event,Online Wagering,"HC Joliet, LLC",0,0,0,0,June,6,2023
+Other Event,Online Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,June,6,2023
+Other Event,Online Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,June,6,2023
+Other Event,Total,"Alton Casino, LLC",0,0,0,0,June,6,2023
+Other Event,Total,"Casino Queen, Inc.",0,0,0,0,June,6,2023
+Other Event,Total,Elgin Riverboat Resort,0,0,0,0,June,6,2023
+Other Event,Total,"Fairmount Park, Inc.",0,0,0,0,June,6,2023
+Other Event,Total,"Hawthorne Race Course, Inc.",0,0,0,0,June,6,2023
+Other Event,Total,"HC Aurora, LLC",0,0,0,0,June,6,2023
+Other Event,Total,"HC Joliet, LLC",0,0,0,0,June,6,2023
+Other Event,Total,"Midwest Gaming & Entertainment, LLC",0,0,0,0,June,6,2023
+Other Event,Total,Par-A-Dice Gaming Corporation,0,0,0,0,June,6,2023
+Professional,In-Person Wagering,"Alton Casino, LLC",11526,1124777.35,17450,761519.38,July,7,2023
+Professional,In-Person Wagering,"Casino Queen, Inc.",39257,1813787.92,33229,1549894.32,July,7,2023
+Professional,In-Person Wagering,Elgin Riverboat Resort,3289,581232.84,2175,126525.65,July,7,2023
+Professional,In-Person Wagering,"Fairmount Park, Inc.",7777,555132.39,1670,156656.6,July,7,2023
+Professional,In-Person Wagering,"Hawthorne Race Course, Inc.",16416,1167499.1,0,0,July,7,2023
+Professional,In-Person Wagering,"HC Aurora, LLC",5952,255464.11,4804,477126.36,July,7,2023
+Professional,In-Person Wagering,"HC Joliet, LLC",5130,368696.78,4552,263534.01,July,7,2023
+Professional,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",26160,3572071.27,23607,2942798.66,July,7,2023
+Professional,In-Person Wagering,Par-A-Dice Gaming Corporation,3030,473407.71,722,82763.54,July,7,2023
+Professional,Online Wagering,"Alton Casino, LLC",0,0,0,0,July,7,2023
+Professional,Online Wagering,"Casino Queen, Inc.",2738142,111078875.7,2954530,118009849,July,7,2023
+Professional,Online Wagering,Elgin Riverboat Resort,90597,13001145.01,250145,19812768.3,July,7,2023
+Professional,Online Wagering,"Fairmount Park, Inc.",3872538,87168989.75,2369663,113267748.7,July,7,2023
+Professional,Online Wagering,"Hawthorne Race Course, Inc.",215300,9433869.17,202932,19486870.16,July,7,2023
+Professional,Online Wagering,"HC Aurora, LLC",46719,3832704.2,203040,15940210.28,July,7,2023
+Professional,Online Wagering,"HC Joliet, LLC",0,0,0,0,July,7,2023
+Professional,Online Wagering,"Midwest Gaming & Entertainment, LLC",314297,14908852.58,605006,37177187.08,July,7,2023
+Professional,Online Wagering,Par-A-Dice Gaming Corporation,293936,12572510.7,397077,16929959.99,July,7,2023
+Professional,Total,"Alton Casino, LLC",11526,1124777.35,17450,761519.38,July,7,2023
+Professional,Total,"Casino Queen, Inc.",2777399,112892663.6,2987759,119559743.3,July,7,2023
+Professional,Total,Elgin Riverboat Resort,93886,13582377.85,252320,19939293.95,July,7,2023
+Professional,Total,"Fairmount Park, Inc.",3880315,87724122.14,2371333,113424405.3,July,7,2023
+Professional,Total,"Hawthorne Race Course, Inc.",231716,10601368.27,202932,19486870.16,July,7,2023
+Professional,Total,"HC Aurora, LLC",52671,4088168.31,207844,16417336.64,July,7,2023
+Professional,Total,"HC Joliet, LLC",5130,368696.78,4552,263534.01,July,7,2023
+Professional,Total,"Midwest Gaming & Entertainment, LLC",340457,18480923.85,628613,40119985.74,July,7,2023
+Professional,Total,Par-A-Dice Gaming Corporation,296966,13045918.41,397799,17012723.53,July,7,2023
+College,In-Person Wagering,"Alton Casino, LLC",15,235,1,20,July,7,2023
+College,In-Person Wagering,"Casino Queen, Inc.",13,1476,56,8111.73,July,7,2023
+College,In-Person Wagering,Elgin Riverboat Resort,10,1224.6,51,13942.5,July,7,2023
+College,In-Person Wagering,"Fairmount Park, Inc.",48,1111,0,0,July,7,2023
+College,In-Person Wagering,"Hawthorne Race Course, Inc.",5,340,0,0,July,7,2023
+College,In-Person Wagering,"HC Aurora, LLC",16,5090.94,2,100,July,7,2023
+College,In-Person Wagering,"HC Joliet, LLC",17,1260.25,4,170,July,7,2023
+College,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",98,10350.52,15,935.79,July,7,2023
+College,In-Person Wagering,Par-A-Dice Gaming Corporation,14,549,0,0,July,7,2023
+College,Online Wagering,"Alton Casino, LLC",0,0,0,0,July,7,2023
+College,Online Wagering,"Casino Queen, Inc.",4102,214960.55,194,3857.13,July,7,2023
+College,Online Wagering,Elgin Riverboat Resort,149,39502.39,517,62529.3,July,7,2023
+College,Online Wagering,"Fairmount Park, Inc.",3155,273330.19,0,0,July,7,2023
+College,Online Wagering,"Hawthorne Race Course, Inc.",250,9877.51,0,0,July,7,2023
+College,Online Wagering,"HC Aurora, LLC",314,9943.15,297,38318.52,July,7,2023
+College,Online Wagering,"HC Joliet, LLC",0,0,0,0,July,7,2023
+College,Online Wagering,"Midwest Gaming & Entertainment, LLC",747,39942.14,127,9399.62,July,7,2023
+College,Online Wagering,Par-A-Dice Gaming Corporation,645,40125.14,0,0,July,7,2023
+College,Total,"Alton Casino, LLC",15,235,1,20,July,7,2023
+College,Total,"Casino Queen, Inc.",4115,216436.55,250,11968.86,July,7,2023
+College,Total,Elgin Riverboat Resort,159,40726.99,568,76471.8,July,7,2023
+College,Total,"Fairmount Park, Inc.",3203,274441.19,0,0,July,7,2023
+College,Total,"Hawthorne Race Course, Inc.",255,10217.51,0,0,July,7,2023
+College,Total,"HC Aurora, LLC",330,15034.09,299,38418.52,July,7,2023
+College,Total,"HC Joliet, LLC",17,1260.25,4,170,July,7,2023
+College,Total,"Midwest Gaming & Entertainment, LLC",845,50292.66,142,10335.41,July,7,2023
+College,Total,Par-A-Dice Gaming Corporation,659,40674.14,0,0,July,7,2023
+Motor Race,In-Person Wagering,"Alton Casino, LLC",244,6593.8,16,1813.37,July,7,2023
+Motor Race,In-Person Wagering,"Casino Queen, Inc.",299,5862,101,2122.66,July,7,2023
+Motor Race,In-Person Wagering,Elgin Riverboat Resort,39,256.99,18,307,July,7,2023
+Motor Race,In-Person Wagering,"Fairmount Park, Inc.",72,2275.25,0,0,July,7,2023
+Motor Race,In-Person Wagering,"Hawthorne Race Course, Inc.",35,2512.5,0,0,July,7,2023
+Motor Race,In-Person Wagering,"HC Aurora, LLC",29,384,35,336,July,7,2023
+Motor Race,In-Person Wagering,"HC Joliet, LLC",140,2942.05,96,1742.33,July,7,2023
+Motor Race,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",91,6746.33,27,1184.65,July,7,2023
+Motor Race,In-Person Wagering,Par-A-Dice Gaming Corporation,17,461,0,0,July,7,2023
+Motor Race,Online Wagering,"Alton Casino, LLC",0,0,0,0,July,7,2023
+Motor Race,Online Wagering,"Casino Queen, Inc.",2639,46530.95,42222,587307.72,July,7,2023
+Motor Race,Online Wagering,Elgin Riverboat Resort,3223,108820.15,2656,121670.94,July,7,2023
+Motor Race,Online Wagering,"Fairmount Park, Inc.",26177,338274.3,3480,60198.16,July,7,2023
+Motor Race,Online Wagering,"Hawthorne Race Course, Inc.",1058,18879.97,149,2529.77,July,7,2023
+Motor Race,Online Wagering,"HC Aurora, LLC",3325,68290.88,3151,84717.8,July,7,2023
+Motor Race,Online Wagering,"HC Joliet, LLC",0,0,0,0,July,7,2023
+Motor Race,Online Wagering,"Midwest Gaming & Entertainment, LLC",6145,102095.7,2700,59732.01,July,7,2023
+Motor Race,Online Wagering,Par-A-Dice Gaming Corporation,3468,39787.03,1055,16965.5,July,7,2023
+Motor Race,Total,"Alton Casino, LLC",244,6593.8,16,1813.37,July,7,2023
+Motor Race,Total,"Casino Queen, Inc.",2938,52392.95,42323,589430.38,July,7,2023
+Motor Race,Total,Elgin Riverboat Resort,3262,109077.14,2674,121977.94,July,7,2023
+Motor Race,Total,"Fairmount Park, Inc.",26249,340549.55,3480,60198.16,July,7,2023
+Motor Race,Total,"Hawthorne Race Course, Inc.",1093,21392.47,149,2529.77,July,7,2023
+Motor Race,Total,"HC Aurora, LLC",3354,68674.88,3186,85053.8,July,7,2023
+Motor Race,Total,"HC Joliet, LLC",140,2942.05,96,1742.33,July,7,2023
+Motor Race,Total,"Midwest Gaming & Entertainment, LLC",6236,108842.03,2727,60916.66,July,7,2023
+Motor Race,Total,Par-A-Dice Gaming Corporation,3485,40248.03,1055,16965.5,July,7,2023
+Other Event,In-Person Wagering,"Alton Casino, LLC",0,0,0,0,July,7,2023
+Other Event,In-Person Wagering,"Casino Queen, Inc.",0,0,0,0,July,7,2023
+Other Event,In-Person Wagering,Elgin Riverboat Resort,0,0,0,0,July,7,2023
+Other Event,In-Person Wagering,"Fairmount Park, Inc.",0,0,0,0,July,7,2023
+Other Event,In-Person Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,July,7,2023
+Other Event,In-Person Wagering,"HC Aurora, LLC",0,0,0,0,July,7,2023
+Other Event,In-Person Wagering,"HC Joliet, LLC",0,0,0,0,July,7,2023
+Other Event,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,July,7,2023
+Other Event,In-Person Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,July,7,2023
+Other Event,Online Wagering,"Alton Casino, LLC",0,0,0,0,July,7,2023
+Other Event,Online Wagering,"Casino Queen, Inc.",0,0,0,0,July,7,2023
+Other Event,Online Wagering,Elgin Riverboat Resort,0,0,0,0,July,7,2023
+Other Event,Online Wagering,"Fairmount Park, Inc.",0,0,0,0,July,7,2023
+Other Event,Online Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,July,7,2023
+Other Event,Online Wagering,"HC Aurora, LLC",0,0,0,0,July,7,2023
+Other Event,Online Wagering,"HC Joliet, LLC",0,0,0,0,July,7,2023
+Other Event,Online Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,July,7,2023
+Other Event,Online Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,July,7,2023
+Other Event,Total,"Alton Casino, LLC",0,0,0,0,July,7,2023
+Other Event,Total,"Casino Queen, Inc.",0,0,0,0,July,7,2023
+Other Event,Total,Elgin Riverboat Resort,0,0,0,0,July,7,2023
+Other Event,Total,"Fairmount Park, Inc.",0,0,0,0,July,7,2023
+Other Event,Total,"Hawthorne Race Course, Inc.",0,0,0,0,July,7,2023
+Other Event,Total,"HC Aurora, LLC",0,0,0,0,July,7,2023
+Other Event,Total,"HC Joliet, LLC",0,0,0,0,July,7,2023
+Other Event,Total,"Midwest Gaming & Entertainment, LLC",0,0,0,0,July,7,2023
+Other Event,Total,Par-A-Dice Gaming Corporation,0,0,0,0,July,7,2023
+Professional,In-Person Wagering,"Alton Casino, LLC",11756,1037217.73,16370,674743.53,August,8,2023
+Professional,In-Person Wagering,"Casino Queen, Inc.",47784,2109346.08,34731,1583075.68,August,8,2023
+Professional,In-Person Wagering,Elgin Riverboat Resort,3388,693760.32,9471,679852.99,August,8,2023
+Professional,In-Person Wagering,"Fairmount Park, Inc.",8558,416189.44,1848,62380.06,August,8,2023
+Professional,In-Person Wagering,"Hawthorne Race Course, Inc.",19946,1651705.25,0,0,August,8,2023
+Professional,In-Person Wagering,"HC Aurora, LLC",6722,397161.59,6113,789324.51,August,8,2023
+Professional,In-Person Wagering,"HC Joliet, LLC",5561,406401.21,4454,234352.46,August,8,2023
+Professional,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",29200,4036316.24,29252,4183383.42,August,8,2023
+Professional,In-Person Wagering,Par-A-Dice Gaming Corporation,3533,393617.64,1205,93046.12,August,8,2023
+Professional,Online Wagering,"Alton Casino, LLC",0,0,0,0,August,8,2023
+Professional,Online Wagering,"Casino Queen, Inc.",3024612,110027761.4,3762014,124456960.4,August,8,2023
+Professional,Online Wagering,Elgin Riverboat Resort,89112,13187964.25,239493,21220356.29,August,8,2023
+Professional,Online Wagering,"Fairmount Park, Inc.",4066124,98451924.96,2603280,119054296.6,August,8,2023
+Professional,Online Wagering,"Hawthorne Race Course, Inc.",268889,9918187.07,234157,19770388.57,August,8,2023
+Professional,Online Wagering,"HC Aurora, LLC",42203,4336437.92,223780,23647292.1,August,8,2023
+Professional,Online Wagering,"HC Joliet, LLC",0,0,0,0,August,8,2023
+Professional,Online Wagering,"Midwest Gaming & Entertainment, LLC",374694,18209039.22,669225,44171297.71,August,8,2023
+Professional,Online Wagering,Par-A-Dice Gaming Corporation,317418,12781397.01,420783,18214009.76,August,8,2023
+Professional,Total,"Alton Casino, LLC",11756,1037217.73,16370,674743.53,August,8,2023
+Professional,Total,"Casino Queen, Inc.",3072396,112137107.5,3796745,126040036,August,8,2023
+Professional,Total,Elgin Riverboat Resort,92500,13881724.57,248964,21900209.28,August,8,2023
+Professional,Total,"Fairmount Park, Inc.",4074682,98868114.4,2605128,119116676.6,August,8,2023
+Professional,Total,"Hawthorne Race Course, Inc.",288835,11569892.32,234157,19770388.57,August,8,2023
+Professional,Total,"HC Aurora, LLC",48925,4733599.51,229893,24436616.61,August,8,2023
+Professional,Total,"HC Joliet, LLC",5561,406401.21,4454,234352.46,August,8,2023
+Professional,Total,"Midwest Gaming & Entertainment, LLC",403894,22245355.46,698477,48354681.13,August,8,2023
+Professional,Total,Par-A-Dice Gaming Corporation,320951,13175014.65,421988,18307055.88,August,8,2023
+College,In-Person Wagering,"Alton Casino, LLC",787,133164.35,161,16056.61,August,8,2023
+College,In-Person Wagering,"Casino Queen, Inc.",559,90496.04,400,74408.12,August,8,2023
+College,In-Person Wagering,Elgin Riverboat Resort,197,23256.05,409,26546.9,August,8,2023
+College,In-Person Wagering,"Fairmount Park, Inc.",406,53272,7,296.75,August,8,2023
+College,In-Person Wagering,"Hawthorne Race Course, Inc.",360,29407.05,0,0,August,8,2023
+College,In-Person Wagering,"HC Aurora, LLC",320,57562.85,139,97907.61,August,8,2023
+College,In-Person Wagering,"HC Joliet, LLC",330,52859.81,52,4937.61,August,8,2023
+College,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",1297,274523.95,279,91757.24,August,8,2023
+College,In-Person Wagering,Par-A-Dice Gaming Corporation,150,20709.5,1,10,August,8,2023
+College,Online Wagering,"Alton Casino, LLC",0,0,0,0,August,8,2023
+College,Online Wagering,"Casino Queen, Inc.",100348,4649341.14,59848,1870161.41,August,8,2023
+College,Online Wagering,Elgin Riverboat Resort,7883,1376256.72,5286,460859.2,August,8,2023
+College,Online Wagering,"Fairmount Park, Inc.",68617,3219757.45,14313,1732459.42,August,8,2023
+College,Online Wagering,"Hawthorne Race Course, Inc.",6599,407820.25,1419,197618.07,August,8,2023
+College,Online Wagering,"HC Aurora, LLC",3204,282263.44,7141,921404.04,August,8,2023
+College,Online Wagering,"HC Joliet, LLC",0,0,0,0,August,8,2023
+College,Online Wagering,"Midwest Gaming & Entertainment, LLC",18682,932172.05,5632,591666.1,August,8,2023
+College,Online Wagering,Par-A-Dice Gaming Corporation,10756,519576.79,2714,145855,August,8,2023
+College,Total,"Alton Casino, LLC",787,133164.35,161,16056.61,August,8,2023
+College,Total,"Casino Queen, Inc.",100907,4739837.18,60248,1944569.53,August,8,2023
+College,Total,Elgin Riverboat Resort,8080,1399512.77,5695,487406.1,August,8,2023
+College,Total,"Fairmount Park, Inc.",69023,3273029.45,14320,1732756.17,August,8,2023
+College,Total,"Hawthorne Race Course, Inc.",6959,437227.3,1419,197618.07,August,8,2023
+College,Total,"HC Aurora, LLC",3524,339826.29,7280,1019311.65,August,8,2023
+College,Total,"HC Joliet, LLC",330,52859.81,52,4937.61,August,8,2023
+College,Total,"Midwest Gaming & Entertainment, LLC",19979,1206696,5911,683423.34,August,8,2023
+College,Total,Par-A-Dice Gaming Corporation,10906,540286.29,2715,145865,August,8,2023
+Motor Race,In-Person Wagering,"Alton Casino, LLC",246,7788.75,12,1444.1,August,8,2023
+Motor Race,In-Person Wagering,"Casino Queen, Inc.",275,4510.24,76,863.42,August,8,2023
+Motor Race,In-Person Wagering,Elgin Riverboat Resort,8,642,9,19,August,8,2023
+Motor Race,In-Person Wagering,"Fairmount Park, Inc.",79,1423,0,0,August,8,2023
+Motor Race,In-Person Wagering,"Hawthorne Race Course, Inc.",13,1101,0,0,August,8,2023
+Motor Race,In-Person Wagering,"HC Aurora, LLC",24,453,17,545,August,8,2023
+Motor Race,In-Person Wagering,"HC Joliet, LLC",122,1839.2,61,1091.18,August,8,2023
+Motor Race,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",51,1051.43,35,807.4,August,8,2023
+Motor Race,In-Person Wagering,Par-A-Dice Gaming Corporation,30,729,0,0,August,8,2023
+Motor Race,Online Wagering,"Alton Casino, LLC",0,0,0,0,August,8,2023
+Motor Race,Online Wagering,"Casino Queen, Inc.",791,16920.41,20987,256976.77,August,8,2023
+Motor Race,Online Wagering,Elgin Riverboat Resort,2108,70612.4,1893,77943.06,August,8,2023
+Motor Race,Online Wagering,"Fairmount Park, Inc.",11269,133936.86,1235,15668.67,August,8,2023
+Motor Race,Online Wagering,"Hawthorne Race Course, Inc.",481,7427.29,8,42.4,August,8,2023
+Motor Race,Online Wagering,"HC Aurora, LLC",1715,32744.77,1383,61960.05,August,8,2023
+Motor Race,Online Wagering,"HC Joliet, LLC",0,0,0,0,August,8,2023
+Motor Race,Online Wagering,"Midwest Gaming & Entertainment, LLC",3246,57864.76,1305,29992.26,August,8,2023
+Motor Race,Online Wagering,Par-A-Dice Gaming Corporation,2019,24017.91,955,11438.46,August,8,2023
+Motor Race,Total,"Alton Casino, LLC",246,7788.75,12,1444.1,August,8,2023
+Motor Race,Total,"Casino Queen, Inc.",1066,21430.65,21063,257840.19,August,8,2023
+Motor Race,Total,Elgin Riverboat Resort,2116,71254.4,1902,77962.06,August,8,2023
+Motor Race,Total,"Fairmount Park, Inc.",11348,135359.86,1235,15668.67,August,8,2023
+Motor Race,Total,"Hawthorne Race Course, Inc.",494,8528.29,8,42.4,August,8,2023
+Motor Race,Total,"HC Aurora, LLC",1739,33197.77,1400,62505.05,August,8,2023
+Motor Race,Total,"HC Joliet, LLC",122,1839.2,61,1091.18,August,8,2023
+Motor Race,Total,"Midwest Gaming & Entertainment, LLC",3297,58916.19,1340,30799.66,August,8,2023
+Motor Race,Total,Par-A-Dice Gaming Corporation,2049,24746.91,955,11438.46,August,8,2023
+Other Event,In-Person Wagering,"Alton Casino, LLC",0,0,0,0,August,8,2023
+Other Event,In-Person Wagering,"Casino Queen, Inc.",0,0,0,0,August,8,2023
+Other Event,In-Person Wagering,Elgin Riverboat Resort,0,0,0,0,August,8,2023
+Other Event,In-Person Wagering,"Fairmount Park, Inc.",0,0,0,0,August,8,2023
+Other Event,In-Person Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,August,8,2023
+Other Event,In-Person Wagering,"HC Aurora, LLC",0,0,0,0,August,8,2023
+Other Event,In-Person Wagering,"HC Joliet, LLC",0,0,0,0,August,8,2023
+Other Event,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,August,8,2023
+Other Event,In-Person Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,August,8,2023
+Other Event,Online Wagering,"Alton Casino, LLC",0,0,0,0,August,8,2023
+Other Event,Online Wagering,"Casino Queen, Inc.",0,0,0,0,August,8,2023
+Other Event,Online Wagering,Elgin Riverboat Resort,0,0,0,0,August,8,2023
+Other Event,Online Wagering,"Fairmount Park, Inc.",0,0,0,0,August,8,2023
+Other Event,Online Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,August,8,2023
+Other Event,Online Wagering,"HC Aurora, LLC",0,0,0,0,August,8,2023
+Other Event,Online Wagering,"HC Joliet, LLC",0,0,0,0,August,8,2023
+Other Event,Online Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,August,8,2023
+Other Event,Online Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,August,8,2023
+Other Event,Total,"Alton Casino, LLC",0,0,0,0,August,8,2023
+Other Event,Total,"Casino Queen, Inc.",0,0,0,0,August,8,2023
+Other Event,Total,Elgin Riverboat Resort,0,0,0,0,August,8,2023
+Other Event,Total,"Fairmount Park, Inc.",0,0,0,0,August,8,2023
+Other Event,Total,"Hawthorne Race Course, Inc.",0,0,0,0,August,8,2023
+Other Event,Total,"HC Aurora, LLC",0,0,0,0,August,8,2023
+Other Event,Total,"HC Joliet, LLC",0,0,0,0,August,8,2023
+Other Event,Total,"Midwest Gaming & Entertainment, LLC",0,0,0,0,August,8,2023
+Other Event,Total,Par-A-Dice Gaming Corporation,0,0,0,0,August,8,2023
+Professional,In-Person Wagering,"Alton Casino, LLC",17661,1448918.06,20395,684150.45,September,9,2023
+Professional,In-Person Wagering,"Casino Queen, Inc.",77313,4035042.02,35371,2054659.72,September,9,2023
+Professional,In-Person Wagering,Elgin Riverboat Resort,3564,648289.65,11007,679101.75,September,9,2023
+Professional,In-Person Wagering,"Fairmount Park, Inc.",16106,776541.28,2738,147483.72,September,9,2023
+Professional,In-Person Wagering,FHR-Illinois  LLC,86,5024.29,25,901,September,9,2023
+Professional,In-Person Wagering,"Hawthorne Race Course, Inc.",26978,2110678.35,87,6561,September,9,2023
+Professional,In-Person Wagering,"HC Aurora, LLC",9622,866750.43,7048,945914.15,September,9,2023
+Professional,In-Person Wagering,"HC Joliet, LLC",8660,758704.24,7051,433655.39,September,9,2023
+Professional,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",36308,6677889.78,31120,3852271.26,September,9,2023
+Professional,In-Person Wagering,Par-A-Dice Gaming Corporation,6953,721485.24,1360,177145.51,September,9,2023
+Professional,In-Person Wagering,Southern Illinois Riverboat/Casino Cruises LLC,254,28026,752,23854.92,September,9,2023
+Professional,Online Wagering,"Alton Casino, LLC",0,0,0,0,September,9,2023
+Professional,Online Wagering,"Casino Queen, Inc.",2740033,103697326.2,8140290,232393396.1,September,9,2023
+Professional,Online Wagering,Elgin Riverboat Resort,111107,21085122.7,308088,26783704.99,September,9,2023
+Professional,Online Wagering,"Fairmount Park, Inc.",7131117,161942082.2,3102494,149795731,September,9,2023
+Professional,Online Wagering,FHR-Illinois  LLC,277,67535.06,71,18352,September,9,2023
+Professional,Online Wagering,"Hawthorne Race Course, Inc.",465193,15992915.54,281684,26753568.01,September,9,2023
+Professional,Online Wagering,"HC Aurora, LLC",112225,7394217.32,230160,19850892.58,September,9,2023
+Professional,Online Wagering,"HC Joliet, LLC",0,0,0,0,September,9,2023
+Professional,Online Wagering,"Midwest Gaming & Entertainment, LLC",432289,22856795.73,752047,44588992.1,September,9,2023
+Professional,Online Wagering,Par-A-Dice Gaming Corporation,496626,18816238.96,552113,20951669.41,September,9,2023
+Professional,Online Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,September,9,2023
+Professional,Total,"Alton Casino, LLC",17661,1448918.06,20395,684150.45,September,9,2023
+Professional,Total,"Casino Queen, Inc.",2817346,107732368.2,8175661,234448055.8,September,9,2023
+Professional,Total,Elgin Riverboat Resort,114671,21733412.35,319095,27462806.74,September,9,2023
+Professional,Total,"Fairmount Park, Inc.",7147223,162718623.5,3105232,149943214.7,September,9,2023
+Professional,Total,FHR-Illinois  LLC,363,72559.35,96,19253,September,9,2023
+Professional,Total,"Hawthorne Race Course, Inc.",492171,18103593.89,281771,26760129.01,September,9,2023
+Professional,Total,"HC Aurora, LLC",121847,8260967.75,237208,20796806.73,September,9,2023
+Professional,Total,"HC Joliet, LLC",8660,758704.24,7051,433655.39,September,9,2023
+Professional,Total,"Midwest Gaming & Entertainment, LLC",468597,29534685.51,783167,48441263.36,September,9,2023
+Professional,Total,Par-A-Dice Gaming Corporation,503579,19537724.2,553473,21128814.92,September,9,2023
+Professional,Total,Southern Illinois Riverboat/Casino Cruises LLC,254,28026,752,23854.92,September,9,2023
+College,In-Person Wagering,"Alton Casino, LLC",6339,568756.04,2598,314320.11,September,9,2023
+College,In-Person Wagering,"Casino Queen, Inc.",4082,635214.55,1530,265926.65,September,9,2023
+College,In-Person Wagering,Elgin Riverboat Resort,1617,321449.15,3713,141677.18,September,9,2023
+College,In-Person Wagering,"Fairmount Park, Inc.",1473,233890.5,164,41427.25,September,9,2023
+College,In-Person Wagering,FHR-Illinois  LLC,78,28807.61,10,1123,September,9,2023
+College,In-Person Wagering,"Hawthorne Race Course, Inc.",4516,360288.35,0,0,September,9,2023
+College,In-Person Wagering,"HC Aurora, LLC",1994,433398.13,1461,972563.65,September,9,2023
+College,In-Person Wagering,"HC Joliet, LLC",3001,355612.41,779,83354.11,September,9,2023
+College,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",8891,2014525.27,2668,705425.87,September,9,2023
+College,In-Person Wagering,Par-A-Dice Gaming Corporation,833,204596.25,49,19988.5,September,9,2023
+College,In-Person Wagering,Southern Illinois Riverboat/Casino Cruises LLC,250,37476.1,416,13219.17,September,9,2023
+College,Online Wagering,"Alton Casino, LLC",0,0,0,0,September,9,2023
+College,Online Wagering,"Casino Queen, Inc.",268270,14316142.64,1363053,52230558.92,September,9,2023
+College,Online Wagering,Elgin Riverboat Resort,61904,13939362.05,45618,4070220.55,September,9,2023
+College,Online Wagering,"Fairmount Park, Inc.",464767,22323792.91,197364,19919695.53,September,9,2023
+College,Online Wagering,FHR-Illinois  LLC,345,79076.93,139,59128,September,9,2023
+College,Online Wagering,"Hawthorne Race Course, Inc.",70084,4503100.39,23532,3578327.71,September,9,2023
+College,Online Wagering,"HC Aurora, LLC",57263,4519562.94,46929,6613104.5,September,9,2023
+College,Online Wagering,"HC Joliet, LLC",0,0,0,0,September,9,2023
+College,Online Wagering,"Midwest Gaming & Entertainment, LLC",141623,8512647.93,66245,7617459.98,September,9,2023
+College,Online Wagering,Par-A-Dice Gaming Corporation,86669,6146828.47,22983,1518038.47,September,9,2023
+College,Online Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,September,9,2023
+College,Total,"Alton Casino, LLC",6339,568756.04,2598,314320.11,September,9,2023
+College,Total,"Casino Queen, Inc.",272352,14951357.19,1364583,52496485.57,September,9,2023
+College,Total,Elgin Riverboat Resort,63521,14260811.2,49331,4211897.73,September,9,2023
+College,Total,"Fairmount Park, Inc.",466240,22557683.41,197528,19961122.78,September,9,2023
+College,Total,FHR-Illinois  LLC,423,107884.54,149,60251,September,9,2023
+College,Total,"Hawthorne Race Course, Inc.",74600,4863388.74,23532,3578327.71,September,9,2023
+College,Total,"HC Aurora, LLC",59257,4952961.07,48390,7585668.15,September,9,2023
+College,Total,"HC Joliet, LLC",3001,355612.41,779,83354.11,September,9,2023
+College,Total,"Midwest Gaming & Entertainment, LLC",150514,10527173.2,68913,8322885.85,September,9,2023
+College,Total,Par-A-Dice Gaming Corporation,87502,6351424.72,23032,1538026.97,September,9,2023
+College,Total,Southern Illinois Riverboat/Casino Cruises LLC,250,37476.1,416,13219.17,September,9,2023
+Motor Race,In-Person Wagering,"Alton Casino, LLC",238,6370,21,6595,September,9,2023
+Motor Race,In-Person Wagering,"Casino Queen, Inc.",313,7829.14,78,1837.81,September,9,2023
+Motor Race,In-Person Wagering,Elgin Riverboat Resort,24,132,5,25,September,9,2023
+Motor Race,In-Person Wagering,"Fairmount Park, Inc.",98,2411.5,0,0,September,9,2023
+Motor Race,In-Person Wagering,FHR-Illinois  LLC,0,0,0,0,September,9,2023
+Motor Race,In-Person Wagering,"Hawthorne Race Course, Inc.",22,1864.25,0,0,September,9,2023
+Motor Race,In-Person Wagering,"HC Aurora, LLC",29,215,4,25,September,9,2023
+Motor Race,In-Person Wagering,"HC Joliet, LLC",77,1160.7,54,859,September,9,2023
+Motor Race,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",60,3057.73,32,1637.57,September,9,2023
+Motor Race,In-Person Wagering,Par-A-Dice Gaming Corporation,11,120,0,0,September,9,2023
+Motor Race,In-Person Wagering,Southern Illinois Riverboat/Casino Cruises LLC,6,55,9,50,September,9,2023
+Motor Race,Online Wagering,"Alton Casino, LLC",0,0,0,0,September,9,2023
+Motor Race,Online Wagering,"Casino Queen, Inc.",1697,43863.07,16658,225837.72,September,9,2023
+Motor Race,Online Wagering,Elgin Riverboat Resort,1625,49143.75,1583,66017.56,September,9,2023
+Motor Race,Online Wagering,"Fairmount Park, Inc.",8973,117959.23,1086,18456.5,September,9,2023
+Motor Race,Online Wagering,FHR-Illinois  LLC,4,299.45,10,1200,September,9,2023
+Motor Race,Online Wagering,"Hawthorne Race Course, Inc.",348,5132.6,29,2629.97,September,9,2023
+Motor Race,Online Wagering,"HC Aurora, LLC",82,2484.46,1638,30075.89,September,9,2023
+Motor Race,Online Wagering,"HC Joliet, LLC",0,0,0,0,September,9,2023
+Motor Race,Online Wagering,"Midwest Gaming & Entertainment, LLC",2540,37366.06,1040,17571.8,September,9,2023
+Motor Race,Online Wagering,Par-A-Dice Gaming Corporation,1163,11913.56,405,6255.39,September,9,2023
+Motor Race,Online Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,September,9,2023
+Motor Race,Total,"Alton Casino, LLC",238,6370,21,6595,September,9,2023
+Motor Race,Total,"Casino Queen, Inc.",2010,51692.21,16736,227675.53,September,9,2023
+Motor Race,Total,Elgin Riverboat Resort,1649,49275.75,1588,66042.56,September,9,2023
+Motor Race,Total,"Fairmount Park, Inc.",9071,120370.73,1086,18456.5,September,9,2023
+Motor Race,Total,FHR-Illinois  LLC,4,299.45,10,1200,September,9,2023
+Motor Race,Total,"Hawthorne Race Course, Inc.",370,6996.85,29,2629.97,September,9,2023
+Motor Race,Total,"HC Aurora, LLC",111,2699.46,1642,30100.89,September,9,2023
+Motor Race,Total,"HC Joliet, LLC",77,1160.7,54,859,September,9,2023
+Motor Race,Total,"Midwest Gaming & Entertainment, LLC",2600,40423.79,1072,19209.37,September,9,2023
+Motor Race,Total,Par-A-Dice Gaming Corporation,1174,12033.56,405,6255.39,September,9,2023
+Motor Race,Total,Southern Illinois Riverboat/Casino Cruises LLC,6,55,9,50,September,9,2023
+Other Event,In-Person Wagering,"Alton Casino, LLC",0,0,0,0,September,9,2023
+Other Event,In-Person Wagering,"Casino Queen, Inc.",0,0,0,0,September,9,2023
+Other Event,In-Person Wagering,Elgin Riverboat Resort,0,0,0,0,September,9,2023
+Other Event,In-Person Wagering,"Fairmount Park, Inc.",0,0,0,0,September,9,2023
+Other Event,In-Person Wagering,FHR-Illinois  LLC,0,0,0,0,September,9,2023
+Other Event,In-Person Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,September,9,2023
+Other Event,In-Person Wagering,"HC Aurora, LLC",0,0,0,0,September,9,2023
+Other Event,In-Person Wagering,"HC Joliet, LLC",0,0,0,0,September,9,2023
+Other Event,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,September,9,2023
+Other Event,In-Person Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,September,9,2023
+Other Event,In-Person Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,September,9,2023
+Other Event,Online Wagering,"Alton Casino, LLC",0,0,0,0,September,9,2023
+Other Event,Online Wagering,"Casino Queen, Inc.",0,0,0,0,September,9,2023
+Other Event,Online Wagering,Elgin Riverboat Resort,0,0,0,0,September,9,2023
+Other Event,Online Wagering,"Fairmount Park, Inc.",0,0,0,0,September,9,2023
+Other Event,Online Wagering,FHR-Illinois  LLC,0,0,0,0,September,9,2023
+Other Event,Online Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,September,9,2023
+Other Event,Online Wagering,"HC Aurora, LLC",0,0,0,0,September,9,2023
+Other Event,Online Wagering,"HC Joliet, LLC",0,0,0,0,September,9,2023
+Other Event,Online Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,September,9,2023
+Other Event,Online Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,September,9,2023
+Other Event,Online Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,September,9,2023
+Other Event,Total,"Alton Casino, LLC",0,0,0,0,September,9,2023
+Other Event,Total,"Casino Queen, Inc.",0,0,0,0,September,9,2023
+Other Event,Total,Elgin Riverboat Resort,0,0,0,0,September,9,2023
+Other Event,Total,"Fairmount Park, Inc.",0,0,0,0,September,9,2023
+Other Event,Total,FHR-Illinois  LLC,0,0,0,0,September,9,2023
+Other Event,Total,"Hawthorne Race Course, Inc.",0,0,0,0,September,9,2023
+Other Event,Total,"HC Aurora, LLC",0,0,0,0,September,9,2023
+Other Event,Total,"HC Joliet, LLC",0,0,0,0,September,9,2023
+Other Event,Total,"Midwest Gaming & Entertainment, LLC",0,0,0,0,September,9,2023
+Other Event,Total,Par-A-Dice Gaming Corporation,0,0,0,0,September,9,2023
+Other Event,Total,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,September,9,2023
+Professional,In-Person Wagering,"Alton Casino, LLC",17277,1270908.06,23542,877624.78,October,10,2023
+Professional,In-Person Wagering,"Casino Queen, Inc.",82313,5183780.02,33629,1761072.63,October,10,2023
+Professional,In-Person Wagering,Elgin Riverboat Resort,3837,788623.77,12235,843580.23,October,10,2023
+Professional,In-Person Wagering,"Fairmount Park, Inc.",17005,1049657.24,3694,193559.51,October,10,2023
+Professional,In-Person Wagering,FHR-Illinois  LLC,2231,591221.09,951,147069,October,10,2023
+Professional,In-Person Wagering,"Hawthorne Race Course, Inc.",28282,2172820.95,78,5756.15,October,10,2023
+Professional,In-Person Wagering,"HC Aurora, LLC",8852,689063.51,8052,1025248.56,October,10,2023
+Professional,In-Person Wagering,"HC Joliet, LLC",8701,819641.84,7146,403031.42,October,10,2023
+Professional,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",34829,5590831.98,30449,3729030.28,October,10,2023
+Professional,In-Person Wagering,Par-A-Dice Gaming Corporation,8205,688608.94,1063,126417.82,October,10,2023
+Professional,In-Person Wagering,Southern Illinois Riverboat/Casino Cruises LLC,235,20001.6,616,21244,October,10,2023
+Professional,Online Wagering,"Alton Casino, LLC",0,0,0,0,October,10,2023
+Professional,Online Wagering,"Casino Queen, Inc.",5892443,209502629.5,6280116,161965601.6,October,10,2023
+Professional,Online Wagering,Elgin Riverboat Resort,136725,23742440.29,340468,27053447.24,October,10,2023
+Professional,Online Wagering,"Fairmount Park, Inc.",9116107,202543914.7,3672374,163705603.1,October,10,2023
+Professional,Online Wagering,FHR-Illinois  LLC,9768,3174946.77,5316,2388384,October,10,2023
+Professional,Online Wagering,"Hawthorne Race Course, Inc.",540547,17414388.89,319945,24641253.68,October,10,2023
+Professional,Online Wagering,"HC Aurora, LLC",119090,8302385.83,253415,20047072.85,October,10,2023
+Professional,Online Wagering,"HC Joliet, LLC",0,0,0,0,October,10,2023
+Professional,Online Wagering,"Midwest Gaming & Entertainment, LLC",426400,25284444.68,811194,51431996.68,October,10,2023
+Professional,Online Wagering,Par-A-Dice Gaming Corporation,468307,21838352.68,565007,21294824.12,October,10,2023
+Professional,Online Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,October,10,2023
+Professional,Total,"Alton Casino, LLC",17277,1270908.06,23542,877624.78,October,10,2023
+Professional,Total,"Casino Queen, Inc.",5974756,214686409.5,6313745,163726674.2,October,10,2023
+Professional,Total,Elgin Riverboat Resort,140562,24531064.06,352703,27897027.47,October,10,2023
+Professional,Total,"Fairmount Park, Inc.",9133112,203593571.9,3676068,163899162.6,October,10,2023
+Professional,Total,FHR-Illinois  LLC,11999,3766167.86,6267,2535453,October,10,2023
+Professional,Total,"Hawthorne Race Course, Inc.",568829,19587209.84,320023,24647009.83,October,10,2023
+Professional,Total,"HC Aurora, LLC",127942,8991449.34,261467,21072321.41,October,10,2023
+Professional,Total,"HC Joliet, LLC",8701,819641.84,7146,403031.42,October,10,2023
+Professional,Total,"Midwest Gaming & Entertainment, LLC",461229,30875276.66,841643,55161026.96,October,10,2023
+Professional,Total,Par-A-Dice Gaming Corporation,476512,22526961.62,566070,21421241.94,October,10,2023
+Professional,Total,Southern Illinois Riverboat/Casino Cruises LLC,235,20001.6,616,21244,October,10,2023
+College,In-Person Wagering,"Alton Casino, LLC",4946,473761.76,2380,226973.77,October,10,2023
+College,In-Person Wagering,"Casino Queen, Inc.",3580,854851,1088,140760.61,October,10,2023
+College,In-Person Wagering,Elgin Riverboat Resort,987,157706.74,3586,123602.59,October,10,2023
+College,In-Person Wagering,"Fairmount Park, Inc.",1462,212055.25,174,24917.25,October,10,2023
+College,In-Person Wagering,FHR-Illinois  LLC,979,362821.36,51,10692,October,10,2023
+College,In-Person Wagering,"Hawthorne Race Course, Inc.",3890,308758.05,0,0,October,10,2023
+College,In-Person Wagering,"HC Aurora, LLC",1609,161282.66,947,481420.17,October,10,2023
+College,In-Person Wagering,"HC Joliet, LLC",2342,318394.69,646,64311.88,October,10,2023
+College,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",8210,1415282.15,2973,787865.94,October,10,2023
+College,In-Person Wagering,Par-A-Dice Gaming Corporation,965,190153,69,13934.5,October,10,2023
+College,In-Person Wagering,Southern Illinois Riverboat/Casino Cruises LLC,147,13678.15,382,11567,October,10,2023
+College,Online Wagering,"Alton Casino, LLC",0,0,0,0,October,10,2023
+College,Online Wagering,"Casino Queen, Inc.",1137179,44832260,200706,9960120.97,October,10,2023
+College,Online Wagering,Elgin Riverboat Resort,51218,11408986.95,42593,3194970.53,October,10,2023
+College,Online Wagering,"Fairmount Park, Inc.",356709,17980524.71,154852,15349461.8,October,10,2023
+College,Online Wagering,FHR-Illinois  LLC,5049,3264885.42,669,461858,October,10,2023
+College,Online Wagering,"Hawthorne Race Course, Inc.",67352,3954018.61,26164,3375211.27,October,10,2023
+College,Online Wagering,"HC Aurora, LLC",37090,3280505.13,33201,4490882.4,October,10,2023
+College,Online Wagering,"HC Joliet, LLC",0,0,0,0,October,10,2023
+College,Online Wagering,"Midwest Gaming & Entertainment, LLC",118396,7063135.42,55596,6490409.98,October,10,2023
+College,Online Wagering,Par-A-Dice Gaming Corporation,64021,4949409.93,18272,1428134.6,October,10,2023
+College,Online Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,October,10,2023
+College,Total,"Alton Casino, LLC",4946,473761.76,2380,226973.77,October,10,2023
+College,Total,"Casino Queen, Inc.",1140759,45687111,201794,10100881.58,October,10,2023
+College,Total,Elgin Riverboat Resort,52205,11566693.69,46179,3318573.12,October,10,2023
+College,Total,"Fairmount Park, Inc.",358171,18192579.96,155026,15374379.05,October,10,2023
+College,Total,FHR-Illinois  LLC,6028,3627706.78,720,472550,October,10,2023
+College,Total,"Hawthorne Race Course, Inc.",71242,4262776.66,26164,3375211.27,October,10,2023
+College,Total,"HC Aurora, LLC",38699,3441787.79,34148,4972302.57,October,10,2023
+College,Total,"HC Joliet, LLC",2342,318394.69,646,64311.88,October,10,2023
+College,Total,"Midwest Gaming & Entertainment, LLC",126606,8478417.57,58569,7278275.92,October,10,2023
+College,Total,Par-A-Dice Gaming Corporation,64986,5139562.93,18341,1442069.1,October,10,2023
+College,Total,Southern Illinois Riverboat/Casino Cruises LLC,147,13678.15,382,11567,October,10,2023
+Motor Race,In-Person Wagering,"Alton Casino, LLC",156,5165,36,1125,October,10,2023
+Motor Race,In-Person Wagering,"Casino Queen, Inc.",75,1024.64,67,820.69,October,10,2023
+Motor Race,In-Person Wagering,Elgin Riverboat Resort,15,90,3,35,October,10,2023
+Motor Race,In-Person Wagering,"Fairmount Park, Inc.",60,2377,0,0,October,10,2023
+Motor Race,In-Person Wagering,FHR-Illinois  LLC,0,0,0,0,October,10,2023
+Motor Race,In-Person Wagering,"Hawthorne Race Course, Inc.",22,1766,0,0,October,10,2023
+Motor Race,In-Person Wagering,"HC Aurora, LLC",40,345,13,145,October,10,2023
+Motor Race,In-Person Wagering,"HC Joliet, LLC",85,1587.05,30,546.04,October,10,2023
+Motor Race,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",56,3083.68,210,1998,October,10,2023
+Motor Race,In-Person Wagering,Par-A-Dice Gaming Corporation,3,45,0,0,October,10,2023
+Motor Race,In-Person Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,October,10,2023
+Motor Race,Online Wagering,"Alton Casino, LLC",0,0,0,0,October,10,2023
+Motor Race,Online Wagering,"Casino Queen, Inc.",1921,44658.94,15489,236410.65,October,10,2023
+Motor Race,Online Wagering,Elgin Riverboat Resort,1154,26547.43,1168,66514.76,October,10,2023
+Motor Race,Online Wagering,"Fairmount Park, Inc.",8118,124406.74,1046,19261.69,October,10,2023
+Motor Race,Online Wagering,FHR-Illinois  LLC,103,7507.93,28,8652.55,October,10,2023
+Motor Race,Online Wagering,"Hawthorne Race Course, Inc.",428,4200.75,0,0,October,10,2023
+Motor Race,Online Wagering,"HC Aurora, LLC",65,5504.5,1351,28939.06,October,10,2023
+Motor Race,Online Wagering,"HC Joliet, LLC",0,0,0,0,October,10,2023
+Motor Race,Online Wagering,"Midwest Gaming & Entertainment, LLC",2480,36588.74,928,29902.09,October,10,2023
+Motor Race,Online Wagering,Par-A-Dice Gaming Corporation,868,204113.2,374,27298.76,October,10,2023
+Motor Race,Online Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,October,10,2023
+Motor Race,Total,"Alton Casino, LLC",156,5165,36,1125,October,10,2023
+Motor Race,Total,"Casino Queen, Inc.",1996,45683.58,15556,237231.34,October,10,2023
+Motor Race,Total,Elgin Riverboat Resort,1169,26637.43,1171,66549.76,October,10,2023
+Motor Race,Total,"Fairmount Park, Inc.",8178,126783.74,1046,19261.69,October,10,2023
+Motor Race,Total,FHR-Illinois  LLC,103,7507.93,28,8652.55,October,10,2023
+Motor Race,Total,"Hawthorne Race Course, Inc.",450,5966.75,0,0,October,10,2023
+Motor Race,Total,"HC Aurora, LLC",105,5849.5,1364,29084.06,October,10,2023
+Motor Race,Total,"HC Joliet, LLC",85,1587.05,30,546.04,October,10,2023
+Motor Race,Total,"Midwest Gaming & Entertainment, LLC",2536,39672.42,1138,31900.09,October,10,2023
+Motor Race,Total,Par-A-Dice Gaming Corporation,871,204158.2,374,27298.76,October,10,2023
+Motor Race,Total,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,October,10,2023
+Other Event,In-Person Wagering,"Alton Casino, LLC",0,0,0,0,October,10,2023
+Other Event,In-Person Wagering,"Casino Queen, Inc.",0,0,0,0,October,10,2023
+Other Event,In-Person Wagering,Elgin Riverboat Resort,0,0,0,0,October,10,2023
+Other Event,In-Person Wagering,"Fairmount Park, Inc.",0,0,0,0,October,10,2023
+Other Event,In-Person Wagering,FHR-Illinois  LLC,0,0,0,0,October,10,2023
+Other Event,In-Person Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,October,10,2023
+Other Event,In-Person Wagering,"HC Aurora, LLC",0,0,0,0,October,10,2023
+Other Event,In-Person Wagering,"HC Joliet, LLC",0,0,0,0,October,10,2023
+Other Event,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,October,10,2023
+Other Event,In-Person Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,October,10,2023
+Other Event,In-Person Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,October,10,2023
+Other Event,Online Wagering,"Alton Casino, LLC",0,0,0,0,October,10,2023
+Other Event,Online Wagering,"Casino Queen, Inc.",0,0,0,0,October,10,2023
+Other Event,Online Wagering,Elgin Riverboat Resort,0,0,0,0,October,10,2023
+Other Event,Online Wagering,"Fairmount Park, Inc.",0,0,0,0,October,10,2023
+Other Event,Online Wagering,FHR-Illinois  LLC,0,0,0,0,October,10,2023
+Other Event,Online Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,October,10,2023
+Other Event,Online Wagering,"HC Aurora, LLC",0,0,0,0,October,10,2023
+Other Event,Online Wagering,"HC Joliet, LLC",0,0,0,0,October,10,2023
+Other Event,Online Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,October,10,2023
+Other Event,Online Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,October,10,2023
+Other Event,Online Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,October,10,2023
+Other Event,Total,"Alton Casino, LLC",0,0,0,0,October,10,2023
+Other Event,Total,"Casino Queen, Inc.",0,0,0,0,October,10,2023
+Other Event,Total,Elgin Riverboat Resort,0,0,0,0,October,10,2023
+Other Event,Total,"Fairmount Park, Inc.",0,0,0,0,October,10,2023
+Other Event,Total,FHR-Illinois  LLC,0,0,0,0,October,10,2023
+Other Event,Total,"Hawthorne Race Course, Inc.",0,0,0,0,October,10,2023
+Other Event,Total,"HC Aurora, LLC",0,0,0,0,October,10,2023
+Other Event,Total,"HC Joliet, LLC",0,0,0,0,October,10,2023
+Other Event,Total,"Midwest Gaming & Entertainment, LLC",0,0,0,0,October,10,2023
+Other Event,Total,Par-A-Dice Gaming Corporation,0,0,0,0,October,10,2023
+Other Event,Total,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,October,10,2023
+Professional,In-Person Wagering,"Alton Casino, LLC",16352,1186688.22,22497,756760.23,November,11,2023
+Professional,In-Person Wagering,"Casino Queen, Inc.",92970,4702533.08,38968,1971239.21,November,11,2023
+Professional,In-Person Wagering,Elgin Riverboat Resort,3424,638647.84,12880,643882.68,November,11,2023
+Professional,In-Person Wagering,"Fairmount Park, Inc.",17643,1041516.86,3993,286336.89,November,11,2023
+Professional,In-Person Wagering,FHR-Illinois  LLC,2627,543133.25,1048,66702,November,11,2023
+Professional,In-Person Wagering,"Hawthorne Race Course, Inc.",27713,2502423.8,111,9818.45,November,11,2023
+Professional,In-Person Wagering,"HC Aurora, LLC",7409,642196.07,8868,1238476.57,November,11,2023
+Professional,In-Person Wagering,"HC Joliet, LLC",7922,604987.13,7136,403519.43,November,11,2023
+Professional,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",33638,5690487.58,28705,3994680.17,November,11,2023
+Professional,In-Person Wagering,Par-A-Dice Gaming Corporation,8163,525566.97,1345,47910.78,November,11,2023
+Professional,In-Person Wagering,Southern Illinois Riverboat/Casino Cruises LLC,189,17967.65,610,22455.5,November,11,2023
+Professional,Online Wagering,"Alton Casino, LLC",0,0,0,0,November,11,2023
+Professional,Online Wagering,"Casino Queen, Inc.",5693279,209028448.2,6168735,151234190.7,November,11,2023
+Professional,Online Wagering,Elgin Riverboat Resort,122620,22594332.4,330956,25065382.43,November,11,2023
+Professional,Online Wagering,"Fairmount Park, Inc.",10392819,239385437.5,4192148,181123597.8,November,11,2023
+Professional,Online Wagering,FHR-Illinois  LLC,9630,3294890.56,4985,1809229,November,11,2023
+Professional,Online Wagering,"Hawthorne Race Course, Inc.",515849,15755703.78,290935,23320246.13,November,11,2023
+Professional,Online Wagering,"HC Aurora, LLC",375013,17488492.91,943859,40071874.86,November,11,2023
+Professional,Online Wagering,"HC Joliet, LLC",0,0,0,0,November,11,2023
+Professional,Online Wagering,"Midwest Gaming & Entertainment, LLC",402865,20805813.29,765621,49747383.36,November,11,2023
+Professional,Online Wagering,Par-A-Dice Gaming Corporation,476198,20728979.2,515671,19566523.66,November,11,2023
+Professional,Online Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,November,11,2023
+Professional,Total,"Alton Casino, LLC",16352,1186688.22,22497,756760.23,November,11,2023
+Professional,Total,"Casino Queen, Inc.",5786249,213730981.3,6207703,153205429.9,November,11,2023
+Professional,Total,Elgin Riverboat Resort,126044,23232980.24,343836,25709265.11,November,11,2023
+Professional,Total,"Fairmount Park, Inc.",10410462,240426954.4,4196141,181409934.7,November,11,2023
+Professional,Total,FHR-Illinois  LLC,12257,3838023.81,6033,1875931,November,11,2023
+Professional,Total,"Hawthorne Race Course, Inc.",543562,18258127.58,291046,23330064.58,November,11,2023
+Professional,Total,"HC Aurora, LLC",382422,18130688.98,952727,41310351.43,November,11,2023
+Professional,Total,"HC Joliet, LLC",7922,604987.13,7136,403519.43,November,11,2023
+Professional,Total,"Midwest Gaming & Entertainment, LLC",436503,26496300.87,794326,53742063.53,November,11,2023
+Professional,Total,Par-A-Dice Gaming Corporation,484361,21254546.17,517016,19614434.44,November,11,2023
+Professional,Total,Southern Illinois Riverboat/Casino Cruises LLC,189,17967.65,610,22455.5,November,11,2023
+College,In-Person Wagering,"Alton Casino, LLC",6606,638715.06,3053,318401.86,November,11,2023
+College,In-Person Wagering,"Casino Queen, Inc.",5281,1303776.52,2099,302358.04,November,11,2023
+College,In-Person Wagering,Elgin Riverboat Resort,1465,225461.38,4977,201717.68,November,11,2023
+College,In-Person Wagering,"Fairmount Park, Inc.",1881,303982.25,450,66939.25,November,11,2023
+College,In-Person Wagering,FHR-Illinois  LLC,1605,767225.1,129,20388,November,11,2023
+College,In-Person Wagering,"Hawthorne Race Course, Inc.",6018,519951.5,0,0,November,11,2023
+College,In-Person Wagering,"HC Aurora, LLC",2318,366402.57,1968,1128252.44,November,11,2023
+College,In-Person Wagering,"HC Joliet, LLC",2933,308328,622,78009.46,November,11,2023
+College,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",12104,2579468.17,3920,1013951.8,November,11,2023
+College,In-Person Wagering,Par-A-Dice Gaming Corporation,1337,412273.75,181,35126.75,November,11,2023
+College,In-Person Wagering,Southern Illinois Riverboat/Casino Cruises LLC,244,46164.5,711,23407.49,November,11,2023
+College,Online Wagering,"Alton Casino, LLC",0,0,0,0,November,11,2023
+College,Online Wagering,"Casino Queen, Inc.",1771983,83632810.6,331004,19683066.86,November,11,2023
+College,Online Wagering,Elgin Riverboat Resort,92219,21506212.06,68752,5903549.1,November,11,2023
+College,Online Wagering,"Fairmount Park, Inc.",484302,44287297.47,311034,46153798.98,November,11,2023
+College,Online Wagering,FHR-Illinois  LLC,12095,5695720.16,2586,1149195,November,11,2023
+College,Online Wagering,"Hawthorne Race Course, Inc.",91959,5214331.42,54876,6600044.3,November,11,2023
+College,Online Wagering,"HC Aurora, LLC",149851,9231190.54,170565,14225755.09,November,11,2023
+College,Online Wagering,"HC Joliet, LLC",0,0,0,0,November,11,2023
+College,Online Wagering,"Midwest Gaming & Entertainment, LLC",192119,10666407.58,97367,11836428.19,November,11,2023
+College,Online Wagering,Par-A-Dice Gaming Corporation,99228,7942462.93,23243,1716070.87,November,11,2023
+College,Online Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,November,11,2023
+College,Total,"Alton Casino, LLC",6606,638715.06,3053,318401.86,November,11,2023
+College,Total,"Casino Queen, Inc.",1777264,84936587.12,333103,19985424.9,November,11,2023
+College,Total,Elgin Riverboat Resort,93684,21731673.44,73729,6105266.78,November,11,2023
+College,Total,"Fairmount Park, Inc.",486183,44591279.72,311484,46220738.23,November,11,2023
+College,Total,FHR-Illinois  LLC,13700,6462945.26,2715,1169583,November,11,2023
+College,Total,"Hawthorne Race Course, Inc.",97977,5734282.92,54876,6600044.3,November,11,2023
+College,Total,"HC Aurora, LLC",152169,9597593.11,172533,15354007.53,November,11,2023
+College,Total,"HC Joliet, LLC",2933,308328,622,78009.46,November,11,2023
+College,Total,"Midwest Gaming & Entertainment, LLC",204223,13245875.75,101287,12850379.99,November,11,2023
+College,Total,Par-A-Dice Gaming Corporation,100565,8354736.68,23424,1751197.62,November,11,2023
+College,Total,Southern Illinois Riverboat/Casino Cruises LLC,244,46164.5,711,23407.49,November,11,2023
+Motor Race,In-Person Wagering,"Alton Casino, LLC",126,3796,25,820,November,11,2023
+Motor Race,In-Person Wagering,"Casino Queen, Inc.",36,485,15,817,November,11,2023
+Motor Race,In-Person Wagering,Elgin Riverboat Resort,18,480,0,0,November,11,2023
+Motor Race,In-Person Wagering,"Fairmount Park, Inc.",53,2714,0,0,November,11,2023
+Motor Race,In-Person Wagering,FHR-Illinois  LLC,0,0,0,0,November,11,2023
+Motor Race,In-Person Wagering,"Hawthorne Race Course, Inc.",4,368,0,0,November,11,2023
+Motor Race,In-Person Wagering,"HC Aurora, LLC",12,170,0,0,November,11,2023
+Motor Race,In-Person Wagering,"HC Joliet, LLC",27,646.8,22,428.08,November,11,2023
+Motor Race,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",28,3425,12,270,November,11,2023
+Motor Race,In-Person Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,November,11,2023
+Motor Race,In-Person Wagering,Southern Illinois Riverboat/Casino Cruises LLC,1,10,0,0,November,11,2023
+Motor Race,Online Wagering,"Alton Casino, LLC",0,0,0,0,November,11,2023
+Motor Race,Online Wagering,"Casino Queen, Inc.",2690,47227.55,12961,235841.03,November,11,2023
+Motor Race,Online Wagering,Elgin Riverboat Resort,1076,38649.05,910,80866.46,November,11,2023
+Motor Race,Online Wagering,"Fairmount Park, Inc.",8543,162263.29,996,24835.19,November,11,2023
+Motor Race,Online Wagering,FHR-Illinois  LLC,35,5992.24,20,7962.97,November,11,2023
+Motor Race,Online Wagering,"Hawthorne Race Course, Inc.",368,12061.31,0,0,November,11,2023
+Motor Race,Online Wagering,"HC Aurora, LLC",102,4755.21,2195,55058.41,November,11,2023
+Motor Race,Online Wagering,"HC Joliet, LLC",0,0,0,0,November,11,2023
+Motor Race,Online Wagering,"Midwest Gaming & Entertainment, LLC",1281,22475.3,655,16834.17,November,11,2023
+Motor Race,Online Wagering,Par-A-Dice Gaming Corporation,252,3422.77,43,713.75,November,11,2023
+Motor Race,Online Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,November,11,2023
+Motor Race,Total,"Alton Casino, LLC",126,3796,25,820,November,11,2023
+Motor Race,Total,"Casino Queen, Inc.",2726,47712.55,12976,236658.03,November,11,2023
+Motor Race,Total,Elgin Riverboat Resort,1094,39129.05,910,80866.46,November,11,2023
+Motor Race,Total,"Fairmount Park, Inc.",8596,164977.29,996,24835.19,November,11,2023
+Motor Race,Total,FHR-Illinois  LLC,35,5992.24,20,7962.97,November,11,2023
+Motor Race,Total,"Hawthorne Race Course, Inc.",372,12429.31,0,0,November,11,2023
+Motor Race,Total,"HC Aurora, LLC",114,4925.21,2195,55058.41,November,11,2023
+Motor Race,Total,"HC Joliet, LLC",27,646.8,22,428.08,November,11,2023
+Motor Race,Total,"Midwest Gaming & Entertainment, LLC",1309,25900.3,667,17104.17,November,11,2023
+Motor Race,Total,Par-A-Dice Gaming Corporation,252,3422.77,43,713.75,November,11,2023
+Motor Race,Total,Southern Illinois Riverboat/Casino Cruises LLC,1,10,0,0,November,11,2023
+Other Event,In-Person Wagering,"Alton Casino, LLC",0,0,0,0,November,11,2023
+Other Event,In-Person Wagering,"Casino Queen, Inc.",0,0,0,0,November,11,2023
+Other Event,In-Person Wagering,Elgin Riverboat Resort,0,0,0,0,November,11,2023
+Other Event,In-Person Wagering,"Fairmount Park, Inc.",0,0,0,0,November,11,2023
+Other Event,In-Person Wagering,FHR-Illinois  LLC,0,0,0,0,November,11,2023
+Other Event,In-Person Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,November,11,2023
+Other Event,In-Person Wagering,"HC Aurora, LLC",0,0,0,0,November,11,2023
+Other Event,In-Person Wagering,"HC Joliet, LLC",0,0,0,0,November,11,2023
+Other Event,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,November,11,2023
+Other Event,In-Person Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,November,11,2023
+Other Event,In-Person Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,November,11,2023
+Other Event,Online Wagering,"Alton Casino, LLC",0,0,0,0,November,11,2023
+Other Event,Online Wagering,"Casino Queen, Inc.",0,0,0,0,November,11,2023
+Other Event,Online Wagering,Elgin Riverboat Resort,0,0,0,0,November,11,2023
+Other Event,Online Wagering,"Fairmount Park, Inc.",0,0,0,0,November,11,2023
+Other Event,Online Wagering,FHR-Illinois  LLC,27,1804.39,0,0,November,11,2023
+Other Event,Online Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,November,11,2023
+Other Event,Online Wagering,"HC Aurora, LLC",0,0,0,0,November,11,2023
+Other Event,Online Wagering,"HC Joliet, LLC",0,0,0,0,November,11,2023
+Other Event,Online Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,November,11,2023
+Other Event,Online Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,November,11,2023
+Other Event,Online Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,November,11,2023
+Other Event,Total,"Alton Casino, LLC",0,0,0,0,November,11,2023
+Other Event,Total,"Casino Queen, Inc.",0,0,0,0,November,11,2023
+Other Event,Total,Elgin Riverboat Resort,0,0,0,0,November,11,2023
+Other Event,Total,"Fairmount Park, Inc.",0,0,0,0,November,11,2023
+Other Event,Total,FHR-Illinois  LLC,27,1804.39,0,0,November,11,2023
+Other Event,Total,"Hawthorne Race Course, Inc.",0,0,0,0,November,11,2023
+Other Event,Total,"HC Aurora, LLC",0,0,0,0,November,11,2023
+Other Event,Total,"HC Joliet, LLC",0,0,0,0,November,11,2023
+Other Event,Total,"Midwest Gaming & Entertainment, LLC",0,0,0,0,November,11,2023
+Other Event,Total,Par-A-Dice Gaming Corporation,0,0,0,0,November,11,2023
+Other Event,Total,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,November,11,2023
+Professional,In-Person Wagering,"Alton Casino, LLC",17720,1557871.02,23754,1000761.17,December,12,2023
+Professional,In-Person Wagering,"Casino Queen, Inc.",87213,4720810.57,37554,1807876.04,December,12,2023
+Professional,In-Person Wagering,Elgin Riverboat Resort,4085,730738.43,16269,737192.68,December,12,2023
+Professional,In-Person Wagering,"Fairmount Park, Inc.",17524,1381851.62,2713,235270.13,December,12,2023
+Professional,In-Person Wagering,FHR-Illinois  LLC,2478,508409.07,680,75603.96,December,12,2023
+Professional,In-Person Wagering,"Hawthorne Race Course, Inc.",30143,2859330.05,102,8217,December,12,2023
+Professional,In-Person Wagering,"HC Aurora, LLC",8134,971219.11,8350,1093849.15,December,12,2023
+Professional,In-Person Wagering,"HC Joliet, LLC",8739,747016.79,7757,344572.42,December,12,2023
+Professional,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",36532,6521195.95,30322,3399044.65,December,12,2023
+Professional,In-Person Wagering,Par-A-Dice Gaming Corporation,8848,454670.21,1425,2136956.77,December,12,2023
+Professional,In-Person Wagering,Southern Illinois Riverboat/Casino Cruises LLC,183,13591.4,807,35433.7,December,12,2023
+Professional,In-Person Wagering,"The Rock Island Boatworks, LLC",171,5386,55,1379,December,12,2023
+Professional,Online Wagering,"Alton Casino, LLC",0,0,0,0,December,12,2023
+Professional,Online Wagering,"Casino Queen, Inc.",4949397,175945000.3,7238123,194210010.7,December,12,2023
+Professional,Online Wagering,Elgin Riverboat Resort,133406,25927512.48,365476,24921947.21,December,12,2023
+Professional,Online Wagering,"Fairmount Park, Inc.",10473143,211992201,4454299,171631257.9,December,12,2023
+Professional,Online Wagering,FHR-Illinois  LLC,7141,2359730.68,4909,1936994.36,December,12,2023
+Professional,Online Wagering,"Hawthorne Race Course, Inc.",492431,19992567.9,309469,29480942.56,December,12,2023
+Professional,Online Wagering,"HC Aurora, LLC",495627,18919976.85,1399599,55829017.17,December,12,2023
+Professional,Online Wagering,"HC Joliet, LLC",0,0,0,0,December,12,2023
+Professional,Online Wagering,"Midwest Gaming & Entertainment, LLC",427018,22046545.32,793962,46777015.1,December,12,2023
+Professional,Online Wagering,Par-A-Dice Gaming Corporation,456461,22148230.43,537201,20623084.98,December,12,2023
+Professional,Online Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,December,12,2023
+Professional,Online Wagering,"The Rock Island Boatworks, LLC",0,0,0,0,December,12,2023
+Professional,Total,"Alton Casino, LLC",17720,1557871.02,23754,1000761.17,December,12,2023
+Professional,Total,"Casino Queen, Inc.",5036610,180665810.9,7275677,196017886.7,December,12,2023
+Professional,Total,Elgin Riverboat Resort,137491,26658250.91,381745,25659139.89,December,12,2023
+Professional,Total,"Fairmount Park, Inc.",10490667,213374052.6,4457012,171866528,December,12,2023
+Professional,Total,FHR-Illinois  LLC,9619,2868139.75,5589,2012598.32,December,12,2023
+Professional,Total,"Hawthorne Race Course, Inc.",522574,22851897.95,309571,29489159.56,December,12,2023
+Professional,Total,"HC Aurora, LLC",503761,19891195.96,1407949,56922866.32,December,12,2023
+Professional,Total,"HC Joliet, LLC",8739,747016.79,7757,344572.42,December,12,2023
+Professional,Total,"Midwest Gaming & Entertainment, LLC",463550,28567741.27,824284,50176059.75,December,12,2023
+Professional,Total,Par-A-Dice Gaming Corporation,465309,22602900.64,538626,22760041.75,December,12,2023
+Professional,Total,Southern Illinois Riverboat/Casino Cruises LLC,183,13591.4,807,35433.7,December,12,2023
+Professional,Total,"The Rock Island Boatworks, LLC",171,5386,55,1379,December,12,2023
+College,In-Person Wagering,"Alton Casino, LLC",4755,598410.93,2675,362909.99,December,12,2023
+College,In-Person Wagering,"Casino Queen, Inc.",4105,709998.99,2151,302394.62,December,12,2023
+College,In-Person Wagering,Elgin Riverboat Resort,1348,172703.11,3805,149147.22,December,12,2023
+College,In-Person Wagering,"Fairmount Park, Inc.",1557,251476,348,76058,December,12,2023
+College,In-Person Wagering,FHR-Illinois  LLC,2835,909906.18,117,25356.64,December,12,2023
+College,In-Person Wagering,"Hawthorne Race Course, Inc.",5798,518392.4,0,0,December,12,2023
+College,In-Person Wagering,"HC Aurora, LLC",1764,400085.84,1098,538778.19,December,12,2023
+College,In-Person Wagering,"HC Joliet, LLC",2290,248278.76,698,70782.29,December,12,2023
+College,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",8008,2274374.67,3003,675992.78,December,12,2023
+College,In-Person Wagering,Par-A-Dice Gaming Corporation,1646,282310.5,236,79439.5,December,12,2023
+College,In-Person Wagering,Southern Illinois Riverboat/Casino Cruises LLC,102,11109.33,745,27996.67,December,12,2023
+College,In-Person Wagering,"The Rock Island Boatworks, LLC",76,5717,20,1406,December,12,2023
+College,Online Wagering,"Alton Casino, LLC",0,0,0,0,December,12,2023
+College,Online Wagering,"Casino Queen, Inc.",870112,46840374.31,557127,37949958.2,December,12,2023
+College,Online Wagering,Elgin Riverboat Resort,74672,17259588.33,53758,4479428.78,December,12,2023
+College,Online Wagering,"Fairmount Park, Inc.",381293,22909876.65,293714,30059171.91,December,12,2023
+College,Online Wagering,FHR-Illinois  LLC,9770,4341564.29,2274,1047419.37,December,12,2023
+College,Online Wagering,"Hawthorne Race Course, Inc.",67057,5755714.69,43646,6824441.29,December,12,2023
+College,Online Wagering,"HC Aurora, LLC",130143,7538390.09,174006,14239893.66,December,12,2023
+College,Online Wagering,"HC Joliet, LLC",0,0,0,0,December,12,2023
+College,Online Wagering,"Midwest Gaming & Entertainment, LLC",136056,8062831.52,96479,12005264.89,December,12,2023
+College,Online Wagering,Par-A-Dice Gaming Corporation,80127,7922587.22,22297,2029870.59,December,12,2023
+College,Online Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,December,12,2023
+College,Online Wagering,"The Rock Island Boatworks, LLC",0,0,0,0,December,12,2023
+College,Total,"Alton Casino, LLC",4755,598410.93,2675,362909.99,December,12,2023
+College,Total,"Casino Queen, Inc.",874217,47550373.3,559278,38252352.82,December,12,2023
+College,Total,Elgin Riverboat Resort,76020,17432291.44,57563,4628576,December,12,2023
+College,Total,"Fairmount Park, Inc.",382850,23161352.65,294062,30135229.91,December,12,2023
+College,Total,FHR-Illinois  LLC,12605,5251470.47,2391,1072776.01,December,12,2023
+College,Total,"Hawthorne Race Course, Inc.",72855,6274107.09,43646,6824441.29,December,12,2023
+College,Total,"HC Aurora, LLC",131907,7938475.93,175104,14778671.85,December,12,2023
+College,Total,"HC Joliet, LLC",2290,248278.76,698,70782.29,December,12,2023
+College,Total,"Midwest Gaming & Entertainment, LLC",144064,10337206.19,99482,12681257.67,December,12,2023
+College,Total,Par-A-Dice Gaming Corporation,81773,8204897.72,22533,2109310.09,December,12,2023
+College,Total,Southern Illinois Riverboat/Casino Cruises LLC,102,11109.33,745,27996.67,December,12,2023
+College,Total,"The Rock Island Boatworks, LLC",76,5717,20,1406,December,12,2023
+Motor Race,In-Person Wagering,"Alton Casino, LLC",1,10,0,0,December,12,2023
+Motor Race,In-Person Wagering,"Casino Queen, Inc.",8,226,0,0,December,12,2023
+Motor Race,In-Person Wagering,Elgin Riverboat Resort,0,0,0,0,December,12,2023
+Motor Race,In-Person Wagering,"Fairmount Park, Inc.",0,0,0,0,December,12,2023
+Motor Race,In-Person Wagering,FHR-Illinois  LLC,0,0,0,0,December,12,2023
+Motor Race,In-Person Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,December,12,2023
+Motor Race,In-Person Wagering,"HC Aurora, LLC",0,0,0,0,December,12,2023
+Motor Race,In-Person Wagering,"HC Joliet, LLC",0,0,0,0,December,12,2023
+Motor Race,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,December,12,2023
+Motor Race,In-Person Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,December,12,2023
+Motor Race,In-Person Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,December,12,2023
+Motor Race,In-Person Wagering,"The Rock Island Boatworks, LLC",1,61,0,0,December,12,2023
+Motor Race,Online Wagering,"Alton Casino, LLC",0,0,0,0,December,12,2023
+Motor Race,Online Wagering,"Casino Queen, Inc.",6,32,140,1565.95,December,12,2023
+Motor Race,Online Wagering,Elgin Riverboat Resort,8,591,6,186,December,12,2023
+Motor Race,Online Wagering,"Fairmount Park, Inc.",19,1025.44,0,0,December,12,2023
+Motor Race,Online Wagering,FHR-Illinois  LLC,0,0,0,0,December,12,2023
+Motor Race,Online Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,December,12,2023
+Motor Race,Online Wagering,"HC Aurora, LLC",0,0,52,618.65,December,12,2023
+Motor Race,Online Wagering,"HC Joliet, LLC",0,0,0,0,December,12,2023
+Motor Race,Online Wagering,"Midwest Gaming & Entertainment, LLC",9,119.57,0,0,December,12,2023
+Motor Race,Online Wagering,Par-A-Dice Gaming Corporation,33,219.47,0,0,December,12,2023
+Motor Race,Online Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,December,12,2023
+Motor Race,Online Wagering,"The Rock Island Boatworks, LLC",0,0,0,0,December,12,2023
+Motor Race,Total,"Alton Casino, LLC",1,10,0,0,December,12,2023
+Motor Race,Total,"Casino Queen, Inc.",14,258,140,1565.95,December,12,2023
+Motor Race,Total,Elgin Riverboat Resort,8,591,6,186,December,12,2023
+Motor Race,Total,"Fairmount Park, Inc.",19,1025.44,0,0,December,12,2023
+Motor Race,Total,FHR-Illinois  LLC,0,0,0,0,December,12,2023
+Motor Race,Total,"Hawthorne Race Course, Inc.",0,0,0,0,December,12,2023
+Motor Race,Total,"HC Aurora, LLC",0,0,52,618.65,December,12,2023
+Motor Race,Total,"HC Joliet, LLC",0,0,0,0,December,12,2023
+Motor Race,Total,"Midwest Gaming & Entertainment, LLC",9,119.57,0,0,December,12,2023
+Motor Race,Total,Par-A-Dice Gaming Corporation,33,219.47,0,0,December,12,2023
+Motor Race,Total,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,December,12,2023
+Motor Race,Total,"The Rock Island Boatworks, LLC",1,61,0,0,December,12,2023
+Other Event,In-Person Wagering,"Alton Casino, LLC",0,0,0,0,December,12,2023
+Other Event,In-Person Wagering,"Casino Queen, Inc.",0,0,0,0,December,12,2023
+Other Event,In-Person Wagering,Elgin Riverboat Resort,0,0,0,0,December,12,2023
+Other Event,In-Person Wagering,"Fairmount Park, Inc.",0,0,0,0,December,12,2023
+Other Event,In-Person Wagering,FHR-Illinois  LLC,0,0,0,0,December,12,2023
+Other Event,In-Person Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,December,12,2023
+Other Event,In-Person Wagering,"HC Aurora, LLC",0,0,0,0,December,12,2023
+Other Event,In-Person Wagering,"HC Joliet, LLC",0,0,0,0,December,12,2023
+Other Event,In-Person Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,December,12,2023
+Other Event,In-Person Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,December,12,2023
+Other Event,In-Person Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,December,12,2023
+Other Event,In-Person Wagering,"The Rock Island Boatworks, LLC",0,0,0,0,December,12,2023
+Other Event,Online Wagering,"Alton Casino, LLC",0,0,0,0,December,12,2023
+Other Event,Online Wagering,"Casino Queen, Inc.",0,0,0,0,December,12,2023
+Other Event,Online Wagering,Elgin Riverboat Resort,0,0,0,0,December,12,2023
+Other Event,Online Wagering,"Fairmount Park, Inc.",0,0,0,0,December,12,2023
+Other Event,Online Wagering,FHR-Illinois  LLC,28,2482.49,0,0,December,12,2023
+Other Event,Online Wagering,"Hawthorne Race Course, Inc.",0,0,0,0,December,12,2023
+Other Event,Online Wagering,"HC Aurora, LLC",0,0,0,0,December,12,2023
+Other Event,Online Wagering,"HC Joliet, LLC",0,0,0,0,December,12,2023
+Other Event,Online Wagering,"Midwest Gaming & Entertainment, LLC",0,0,0,0,December,12,2023
+Other Event,Online Wagering,Par-A-Dice Gaming Corporation,0,0,0,0,December,12,2023
+Other Event,Online Wagering,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,December,12,2023
+Other Event,Online Wagering,"The Rock Island Boatworks, LLC",0,0,0,0,December,12,2023
+Other Event,Total,"Alton Casino, LLC",0,0,0,0,December,12,2023
+Other Event,Total,"Casino Queen, Inc.",0,0,0,0,December,12,2023
+Other Event,Total,Elgin Riverboat Resort,0,0,0,0,December,12,2023
+Other Event,Total,"Fairmount Park, Inc.",0,0,0,0,December,12,2023
+Other Event,Total,FHR-Illinois  LLC,28,2482.49,0,0,December,12,2023
+Other Event,Total,"Hawthorne Race Course, Inc.",0,0,0,0,December,12,2023
+Other Event,Total,"HC Aurora, LLC",0,0,0,0,December,12,2023
+Other Event,Total,"HC Joliet, LLC",0,0,0,0,December,12,2023
+Other Event,Total,"Midwest Gaming & Entertainment, LLC",0,0,0,0,December,12,2023
+Other Event,Total,Par-A-Dice Gaming Corporation,0,0,0,0,December,12,2023
+Other Event,Total,Southern Illinois Riverboat/Casino Cruises LLC,0,0,0,0,December,12,2023
+Other Event,Total,"The Rock Island Boatworks, LLC",0,0,0,0,December,12,2023
